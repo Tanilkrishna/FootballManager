@@ -35,12 +35,8 @@ tools/diagnose/.reports/
 *.db-wal
 data/processed/
 
-# Tests, UI snapshots, logs, and scratch artifacts
+# UI snapshots, logs, and scratch artifacts
 .env.test
-apps/pipeline/tests/
-apps/web/test/
-packages/engine/test/
-tools/diagnose/test/
 docs/demo/screenshots/
 docs/reports/screenshots/
 docs/reports/s12_0_baseline/
