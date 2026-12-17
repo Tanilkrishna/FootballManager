@@ -1,0 +1,32 @@
+{
+  "stage": "S9",
+  "status": "COMPLETE",
+  "tag": "s9-gameplay-stable",
+  "coreDbPath": "data/fbm_core.db",
+  "coreDbSha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+  "coreDbSaveCount": 219,
+  "coreDbIntegrity": "ok",
+  "builds": {
+    "engine": "PASS",
+    "db": "PASS",
+    "webTypecheck": "PASS",
+    "webProductionBuild": "PASS"
+  },
+  "tests": {
+    "engineConfigured": "199/199 PASS (20.60s)",
+    "engineS8AndS98Gates": "9/9 PASS (2.67s)",
+    "pythonSafe": "4/4 PASS (1 deselected by safety guard)",
+    "s9_4": "5/5 PASS (34.66s)",
+    "s9_5": "5/5 PASS (174.59s)",
+    "s9_6": "4/4 PASS (60.52s)",
+    "s9_7": "4/4 PASS (73.74s)",
+    "s9_9": "5/5 PASS (3.37s)",
+    "s9_10": "5/5 PASS (65.75s)"
+  },
+  "browserE2E": {
+    "desktop": "1440x900 PASS (10/10)",
+    "mobile": "390x844 PASS (0 overflow)",
+    "consoleErrors": 0,
+    "failedRequests": 0
+  }
+}

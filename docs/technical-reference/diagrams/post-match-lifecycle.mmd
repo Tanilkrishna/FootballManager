@@ -1,0 +1,16 @@
+sequenceDiagram
+    participant UI as MatchLiveSimulationPage
+    participant API as POST .../post-match
+    participant SVC as PostMatchProcessingService
+    participant REPO as SqliteWorldRepository
+    participant SQL as SQLite
+    UI->>API: Trigger post-match
+    API->>SVC: processPostMatch(careerId, fixtureId)
+    SVC->>REPO: acquirePostMatchLock()
+    REPO->>SQL: INSERT/UPDATE post_match_processing (ACQUIRED, lock_token, fencing_version)
+    SVC->>REPO: startPostMatchProcessing()
+    SVC->>SVC: Recovery + Progression + Injury + Disciplinary + CareerHistory
+    SVC->>REPO: commitPostMatchProcessing(worldSnapshotParams)
+    REPO->>SQL: BEGIN TX -> saveWorldSnapshotInTx(CAS) -> UPDATE COMPLETED -> COMMIT
+    SVC-->>API: PostMatchProcessingRecord
+    API-->>UI: 200 OK (clears gate)

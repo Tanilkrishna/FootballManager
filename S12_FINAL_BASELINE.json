@@ -1,0 +1,47 @@
+{
+  "stage": "S12",
+  "status": "IMPLEMENTATION_COMPLETE_PENDING_FINAL_UNINTERRUPTED_BASELINE_AND_VIEWPORT_SWEEP",
+  "branch": "stage-12",
+  "baseTag": "s11-final-closure-stable",
+  "baseCommit": "4bb43af0d00401c20174ec65a301ea62beab365e",
+  "productionCommit": "ed2a8fd8b4d187e5e224f334d964b28240bfc65d",
+  "stage12TagCreated": false,
+  "engineOrDbModified": false,
+  "coreDbPath": "data/fbm_core.db",
+  "coreDbSha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+  "coreDbIntegrity": "ok",
+  "coreDbForeignKeyViolations": 0,
+  "workstreamCommits": {
+    "S12.G0": "c10f314",
+    "S12.1": "2786e96",
+    "S12.2": "26cc6c4",
+    "S12.3": "62eefef",
+    "S12.4": "9f47e6e",
+    "S12.5": "aa5d13d",
+    "S12.6": "1416851",
+    "S12.7": "37c4d0f",
+    "S12.8": "ec12e93",
+    "S12.9": "9765773",
+    "S12.10": "ed2a8fd"
+  },
+  "verification": {
+    "build": "PASS (exit 0)",
+    "lint": "PASS (exit 0, 0 errors)",
+    "webTypecheck": "PASS (exit 0)",
+    "browserE2E": {
+      "phase6": "PASS (61.2s)",
+      "phase7": "PASS (70.6s, ConfirmDialog verified)",
+      "phase8": "PASS (25.7s)",
+      "s10_10_release_gate": "PASS 4/4 (90.5s)",
+      "s10_closure_browser_23": "PASS 23/23 (62.2s)"
+    },
+    "staticAlertJargonSweep": "PASS (0 leaks)",
+    "inheritedS12G0": {
+      "engineTests": "234/234 PASS",
+      "engineSupplementalTests": "49/49 PASS",
+      "pythonTests": "5/5 PASS",
+      "webNonBrowserTests": "45/45 PASS"
+    },
+    "uninterruptedBaselineOnFinalCommit": "PENDING"
+  }
+}

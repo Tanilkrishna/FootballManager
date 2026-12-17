@@ -1,0 +1,11 @@
+# 34. Development History (Phases 1–8)
+
+1. **Phase 1 — Core Engine Foundation:** Implemented `FootballWorld`, `DeterministicPRNG` (Mulberry32), `MatchSimulator`, and `calculateOvr` (`POSITIONAL_WEIGHTS`).
+2. **Phase 2 — World Calendar & Competition Engine:** Implemented `WorldCalendar`, `SeasonCalendar`, `FixtureScheduler` (SHA-256 history chain), `RoundRobinGenerator`, `LeagueTable`, `CupEngine`, `PromotionRelegationManager`, `EuropeanQualificationResolver`, and `DisciplinaryEngine`.
+3. **Phase 3 — AI Managers & Tactical Intelligence:** Implemented `AIManager`, `FormationSelector`, `SquadSelector`, `RotationEngine`, `SubstitutionEngine`, `TacticalEngine`, and `ManagerProfileFactory`.
+4. **Phase 4 — Transfers, Contracts, Registration & Scouting:** Implemented `TransferMarket`, `NegotiationEngine`, `ContractEngine`, `LoanEngine`, `PlayerValuationEngine`, `RecruitmentEngine`, `RegistrationEngine` (HMAC overrides), `FinancialEngine`, `ScoutingEngine`, and `FogOfWarEngine`.
+5. **Phase 5 — Career Gameplay & Application Integration:** Built Next.js 14 `apps/web` client, `SqliteWorldRepository`, `MatchdayService`, `MatchSimulationService`, and `PostMatchProcessingService` (Stage 1–5 hardening, fenced leases, 219-save compatibility).
+6. **Phase 6 — Advanced Matchday Experience:** Implemented `InteractiveMatchSession`, `MatchKernel`, `MatchPhaseEngine`, `MatchIntelligenceEngine`, `match_sessions`, and `match_session_requests` idempotency.
+7. **Phase 7 — Complete Career Management:** Implemented `BoardEngine`, `JobMarketEngine`, `ManagerContractEngine`, `CareerHistoryTracker`, `InboxEngine`, `LegacyCareerHydrator`, and atomic `commitCareerEmploymentMutationTx`.
+8. **Phase 8 — Club Infrastructure, Financial Management & Release Readiness:** Implemented `OrganizationFinanceEngine`, `StaffEngine`, `TrainingEngine`, `YouthAcademyEngine`, `InfrastructureEngine`, `KnockoutResolutionEngine`, 5 new UI pages, and 11 new API routes.
+9. **Post-Phase-8 Backend Audit & Live Demo Closure:** Fixed `DEMO-001`..`DEMO-006`, added `ensureRuntimePragmas()`, `WorldDataLoader` `ES1` league normalization, `listCareers()` `json_extract` optimization, and `requireNoActiveMatch: true` atomic guards on Phase 8 mutations.

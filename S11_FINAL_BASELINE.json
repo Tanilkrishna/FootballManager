@@ -1,0 +1,48 @@
+{
+  "stage": "S11",
+  "status": "FULLY_CLOSED_ALL_MANDATORY_RELEASE_GATES_PASSED",
+  "branch": "stage-11",
+  "candidateCommit": "96b16728bc010299e1ac6eb7e1fee81785514d66",
+  "tag": "s11-final-closure-stable",
+  "baseTag": "s10-final-closure-stable",
+  "coreDbPath": "data/fbm_core.db",
+  "coreDbSha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+  "coreDbSaveCount": 219,
+  "coreDbIntegrity": "ok",
+  "coreDbForeignKeyViolations": 0,
+  "builds": {
+    "engine": "PASS",
+    "db": "PASS",
+    "web": "PASS",
+    "webTypecheck": "PASS",
+    "lint": "PASS"
+  },
+  "tests": {
+    "engineTests": "234/234 PASS (17.81 s)",
+    "engineSupplementalTests": "49/49 PASS across 14 files (143.03 s)",
+    "pythonPipeline": "5/5 PASS in isolated temp DB (4.30 s, 0 deselected)",
+    "webTests": "49/50 files PASS in diagnose:test + gameplay-gaps-closure.test.ts 6/6 PASS (106.57 s) after await fix",
+    "s11F5": "3/3 PASS (including >15,000-key dataset)",
+    "legacySaves": "219/219 deserialized, 30/30 mutation-reloaded"
+  },
+  "season30FinalSeed7777": {
+    "reportId": "diag-2026-12-13T05-44-53-304Z",
+    "seasonsCompleted": 30,
+    "archivedFixtures": 81960,
+    "archivedTransactions": 602766,
+    "blockedFixtures": 0,
+    "postponedFixtures": 0,
+    "fallbackMatches": 0,
+    "hardInvariantViolations": 0,
+    "persistenceMatch": true,
+    "saveMs": 454,
+    "ordinarySaveMs": 490,
+    "loadMs": 6607,
+    "activeSnapshotBytes": 5528536,
+    "totalLogicalArchiveBytes": 825881489,
+    "totalEncodedArchiveBytes": 241035537,
+    "physicalDbTotalBytes": 938457352,
+    "peakRssMB": 984.21,
+    "peakHeapUsedMB": 401.27
+  }
+}

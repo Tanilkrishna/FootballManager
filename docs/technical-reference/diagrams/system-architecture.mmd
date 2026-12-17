@@ -1,0 +1,7 @@
+flowchart TB
+    UI["Next.js 14 Client Pages (18 routes)"] --> API["API Route Handlers (72 endpoints + Zod)"]
+    API --> SVC["Backend Services (20 static classes)"]
+    SVC --> FW["FootballWorld (@fbm/engine)"]
+    SVC --> REPO["SqliteWorldRepository (@fbm/db)"]
+    REPO --> DB[("SQLite (fbm_core.db / fbm_demo.db)")]
+    PIPE["Python 3.11 ETL Pipeline"] --> DB

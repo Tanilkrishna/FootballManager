@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#10b981" stroke-width="3"/>
+  <path d="M32 12 L48 19 V33 C48 43 40.5 50 32 53 C23.5 50 16 43 16 33 V19 Z" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="32" y="37" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="16" fill="#f8fafc" letter-spacing="-0.5">FM</text>
+</svg>

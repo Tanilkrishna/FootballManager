@@ -1,0 +1,5911 @@
+{
+  "generatedAt": "2026-12-06T04:44:52.727Z",
+  "gitHead": "c19e382af19dce297f87c606ecf506a5c9a7667e",
+  "coreDatabase": {
+    "path": "data/fbm_core.db",
+    "sha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+    "savesCount": 219,
+    "classification": "PROTECTED_PRODUCTION_CORE_DB"
+  },
+  "summary": {
+    "totalTestDbCount": 720,
+    "totalTestDbBytes": 37055700992,
+    "retainedCheckpointCount": 8,
+    "retainedCheckpointBytes": 11472044032,
+    "disposableTestDbCount": 712,
+    "disposableTestDbBytes": 25583656960,
+    "cleanupExecuted": false
+  },
+  "retainedCheckpoints": [
+    {
+      "file": "data/fbm_test_diag_sim_1796440057118.db",
+      "bytes": 786341888,
+      "lastModified": "2026-12-05T03:39:38.878Z",
+      "hasWal": false,
+      "hasShm": false,
+      "seed": 7777,
+      "reportId": "diag-2026-12-05T03-07-30-800Z",
+      "reason": "Seed 7777 Season 9 intermediate endurance checkpoint",
+      "careerId": "s8_sim_7777_1796440058530",
+      "season": "2033/2034",
+      "currentDate": "2026-12-06",
+      "version": 11,
+      "payloadBytes": 44159728,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796447683747.db",
+      "bytes": 1823789056,
+      "lastModified": "2026-12-05T06:00:42.837Z",
+      "hasWal": false,
+      "hasShm": false,
+      "seed": 7777,
+      "reportId": "diag-2026-12-05T05-14-37-594Z",
+      "reason": "Seed 7777 Season 22 intermediate endurance checkpoint",
+      "careerId": "s8_sim_7777_1796440058530",
+      "season": "2046/2047",
+      "currentDate": "2026-12-06",
+      "version": 26,
+      "payloadBytes": 81313274,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796450468792.db",
+      "bytes": 1997189120,
+      "lastModified": "2026-12-05T06:09:18.346Z",
+      "hasWal": true,
+      "hasShm": true,
+      "seed": 7777,
+      "reportId": "diag-2026-12-05T06-01-03-629Z",
+      "reason": "Seed 7777 Season 26 pre-S8.3 failure reproduction checkpoint",
+      "careerId": "s8_sim_7777_1796440058530",
+      "season": "2049/2050",
+      "currentDate": "2026-12-06",
+      "version": 29,
+      "payloadBytes": 85206465,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796457633361.db",
+      "bytes": 2331279360,
+      "lastModified": "2026-12-05T08:18:13.925Z",
+      "hasWal": true,
+      "hasShm": true,
+      "seed": 7777,
+      "reportId": "diag-2026-12-05T08-00-27-309Z",
+      "reason": "Seed 7777 Season 29/30 rollover checkpoint (pre-Season 30 completion)",
+      "careerId": "s8_sim_7777_1796440058530",
+      "season": "2053/2054",
+      "currentDate": "2026-12-06",
+      "version": 35,
+      "payloadBytes": 66583205,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796458717792.db",
+      "bytes": 843771904,
+      "lastModified": "2026-12-05T08:35:58.412Z",
+      "hasWal": true,
+      "hasShm": true,
+      "seed": 1337,
+      "reportId": "diag-2026-12-05T08-18-33-604Z",
+      "reason": "Seed 1337 Season 10 completed checkpoint (27,320 matches)",
+      "careerId": "s8_sim_1337_1796458718840",
+      "season": "2034/2035",
+      "currentDate": "2026-12-06",
+      "version": 12,
+      "payloadBytes": 34683458,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796522619703.db",
+      "bytes": 438394880,
+      "lastModified": "2026-12-06T02:56:32.075Z",
+      "hasWal": false,
+      "hasShm": false,
+      "seed": 4242,
+      "reportId": "diag-2026-12-06T02-02-37-764Z",
+      "reason": "Seed 4242 Season 5 intermediate checkpoint",
+      "careerId": "s8_sim_4242_1796522633684",
+      "season": "2029/2030",
+      "currentDate": "2026-12-06",
+      "version": 7,
+      "payloadBytes": 24268394,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796525856301.db",
+      "bytes": 827076608,
+      "lastModified": "2026-12-06T03:10:23.988Z",
+      "hasWal": true,
+      "hasShm": true,
+      "seed": 4242,
+      "reportId": "diag-2026-12-06T02-57-16-116Z",
+      "reason": "Seed 4242 Season 10 completed checkpoint (27,320 matches)",
+      "careerId": "s8_sim_4242_1796522633684",
+      "season": "2034/2035",
+      "currentDate": "2026-12-06",
+      "version": 14,
+      "payloadBytes": 35373794,
+      "integrity": "ok"
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796530135752.db",
+      "bytes": 2424201216,
+      "lastModified": "2026-12-06T04:22:00.295Z",
+      "hasWal": false,
+      "hasShm": false,
+      "seed": 7777,
+      "reportId": "diag-2026-12-06T04-07-25-086Z",
+      "reason": "Seed 7777 Season 30 completed checkpoint (81,960 matches, 30 seasons)",
+      "careerId": "s8_sim_7777_1796440058530",
+      "season": "2054/2055",
+      "currentDate": "2026-12-06",
+      "version": 38,
+      "payloadBytes": 68226333,
+      "integrity": "ok"
+    }
+  ],
+  "testDatabaseInventory": [
+    {
+      "file": "data/fbm_test.db",
+      "bytes": 2158120960,
+      "lastModified": "2026-12-05T08:38:56.046Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796048979190.db",
+      "bytes": 21622784,
+      "lastModified": "2026-11-30T14:29:48.320Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796049033517.db",
+      "bytes": 22429696,
+      "lastModified": "2026-11-30T14:30:47.388Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796049364816.db",
+      "bytes": 22470656,
+      "lastModified": "2026-11-30T14:36:25.158Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796049467319.db",
+      "bytes": 22466560,
+      "lastModified": "2026-11-30T14:39:02.362Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796100015177.db",
+      "bytes": 22466560,
+      "lastModified": "2026-12-01T04:40:38.536Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_api_1796367645938.db",
+      "bytes": 24932352,
+      "lastModified": "2026-12-04T07:01:15.415Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796050294005.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T14:51:34.424Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796050381898.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T14:53:02.291Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796050419681.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T14:53:40.049Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796050481205.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T14:54:41.559Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796051807456.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:16:47.832Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796051855729.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:17:36.092Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796052740638.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:32:21.025Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796052876361.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:34:36.764Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796052964377.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:36:04.795Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796053380307.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:43:00.753Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796054247272.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:57:27.639Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796054478505.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T16:01:18.883Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796095397744.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:23:21.149Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796096017318.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:33:40.641Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796096534787.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:42:19.299Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796096820050.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:47:03.730Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796097388613.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:56:32.099Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796097649518.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:00:49.954Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796097817007.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:03:38.381Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796099466804.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:31:07.709Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796099669512.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:34:30.169Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796106096341.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:21:36.917Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796106434698.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:27:15.318Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796107159181.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:39:19.932Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796107384629.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:43:05.202Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796360063736.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T04:54:24.931Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796363521304.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T05:52:01.908Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796367972379.db",
+      "bytes": 2342912,
+      "lastModified": "2026-12-04T07:07:27.620Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796368166740.db",
+      "bytes": 358649856,
+      "lastModified": "2026-12-04T07:25:27.350Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796369396139.db",
+      "bytes": 2342912,
+      "lastModified": "2026-12-04T07:37:37.195Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796370568452.db",
+      "bytes": 413876224,
+      "lastModified": "2026-12-04T08:05:28.365Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796371595320.db",
+      "bytes": 861941760,
+      "lastModified": "2026-12-04T08:21:53.383Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796372636621.db",
+      "bytes": 474214400,
+      "lastModified": "2026-12-04T08:32:12.435Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796397342044.db",
+      "bytes": 465178624,
+      "lastModified": "2026-12-04T15:30:59.352Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796398383371.db",
+      "bytes": 465465344,
+      "lastModified": "2026-12-04T15:39:33.382Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796398851874.db",
+      "bytes": 401408000,
+      "lastModified": "2026-12-04T15:47:26.673Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796399280015.db",
+      "bytes": 566349824,
+      "lastModified": "2026-12-04T15:56:41.543Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796400307329.db",
+      "bytes": 789360640,
+      "lastModified": "2026-12-04T16:31:32.994Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796402086794.db",
+      "bytes": 809209856,
+      "lastModified": "2026-12-04T16:38:24.232Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796402403475.db",
+      "bytes": 616071168,
+      "lastModified": "2026-12-05T02:11:49.409Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796437167034.db",
+      "bytes": 479391744,
+      "lastModified": "2026-12-05T02:21:01.592Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796437757802.db",
+      "bytes": 838832128,
+      "lastModified": "2026-12-05T02:41:27.451Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796438549964.db",
+      "bytes": 922316800,
+      "lastModified": "2026-12-05T03:06:40.539Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796440057118.db",
+      "bytes": 786341888,
+      "lastModified": "2026-12-05T03:39:38.878Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796442416302.db",
+      "bytes": 306245632,
+      "lastModified": "2026-12-05T04:13:01.390Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796444084846.db",
+      "bytes": 325509120,
+      "lastModified": "2026-12-05T04:42:16.744Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796445900544.db",
+      "bytes": 0,
+      "lastModified": "2026-12-05T05:00:15.005Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796446788261.db",
+      "bytes": 325509120,
+      "lastModified": "2026-12-05T04:42:16.744Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796446802876.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T05:00:04.087Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796447683747.db",
+      "bytes": 1823789056,
+      "lastModified": "2026-12-05T06:00:42.837Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796450468792.db",
+      "bytes": 1997189120,
+      "lastModified": "2026-12-05T06:09:18.346Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796456079392.db",
+      "bytes": 2078433280,
+      "lastModified": "2026-12-05T07:42:04.013Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796456848621.db",
+      "bytes": 2093674496,
+      "lastModified": "2026-12-05T07:53:25.613Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796457633361.db",
+      "bytes": 2331279360,
+      "lastModified": "2026-12-05T08:18:13.925Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796458717792.db",
+      "bytes": 843771904,
+      "lastModified": "2026-12-05T08:35:58.412Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796460236747.db",
+      "bytes": 585342976,
+      "lastModified": "2026-12-05T08:55:26.226Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796520639873.db",
+      "bytes": 179261440,
+      "lastModified": "2026-12-06T01:40:05.693Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796522619703.db",
+      "bytes": 438394880,
+      "lastModified": "2026-12-06T02:56:32.075Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796525856301.db",
+      "bytes": 827076608,
+      "lastModified": "2026-12-06T03:10:23.988Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_diag_sim_1796530135752.db",
+      "bytes": 2424201216,
+      "lastModified": "2026-12-06T04:22:00.295Z",
+      "classification": "RETAINED_S8_CHECKPOINT",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10064.db",
+      "bytes": 21925888,
+      "lastModified": "2026-11-30T05:14:18.785Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10220.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:40:16.207Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10312.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:39:08.556Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10364.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:10:29.576Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10376.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T05:56:12.713Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10404.db",
+      "bytes": 2457600,
+      "lastModified": "2026-12-05T08:36:33.872Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10496.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T15:56:02.133Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10504.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T12:18:42.477Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10512.db",
+      "bytes": 23912448,
+      "lastModified": "2026-12-04T08:35:32.484Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10516.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:51:00.002Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10532.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-29T06:10:45.418Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10624.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-26T14:14:35.671Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10656.db",
+      "bytes": 21295104,
+      "lastModified": "2026-11-30T04:59:35.312Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10672.db",
+      "bytes": 5267456,
+      "lastModified": "2026-11-16T05:27:31.120Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10692.db",
+      "bytes": 20017152,
+      "lastModified": "2026-11-28T08:30:34.598Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10720.db",
+      "bytes": 5382144,
+      "lastModified": "2026-11-16T11:58:58.726Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10772.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T04:46:58.644Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10784.db",
+      "bytes": 4980736,
+      "lastModified": "2026-11-15T18:59:52.368Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10816.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-16T12:15:41.022Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10836.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T04:53:19.257Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10900.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T18:35:52.675Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10928.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:40:15.365Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p10968.db",
+      "bytes": 19488768,
+      "lastModified": "2026-11-28T07:01:00.166Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11044.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T08:32:50.612Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11064.db",
+      "bytes": 39530496,
+      "lastModified": "2026-11-30T02:52:59.477Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p11080.db",
+      "bytes": 19656704,
+      "lastModified": "2026-11-28T07:47:01.113Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11104.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T08:19:27.028Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11156.db",
+      "bytes": 4980736,
+      "lastModified": "2026-11-15T18:56:18.648Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11160.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-29T08:03:07.511Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11292.db",
+      "bytes": 54771712,
+      "lastModified": "2026-11-29T05:25:00.570Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11320.db",
+      "bytes": 41082880,
+      "lastModified": "2026-11-30T07:37:47.405Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11324.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-05T02:22:45.924Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1136.db",
+      "bytes": 29917184,
+      "lastModified": "2026-11-30T02:52:25.139Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11364.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T06:38:54.874Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11384.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-30T07:37:37.633Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11400.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:28:07.948Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11416.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T14:59:45.348Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11464.db",
+      "bytes": 59879424,
+      "lastModified": "2026-11-30T05:00:28.399Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11488.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-30T04:54:04.995Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11512.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T15:03:02.492Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11528.db",
+      "bytes": 23695360,
+      "lastModified": "2026-12-04T06:46:46.786Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1156.db",
+      "bytes": 19791872,
+      "lastModified": "2026-11-29T07:58:01.553Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11620.db",
+      "bytes": 19791872,
+      "lastModified": "2026-11-29T06:06:58.030Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11648.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:35:05.847Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11668.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:42:23.388Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11688.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-29T06:11:02.654Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11720.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:41:03.069Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11784.db",
+      "bytes": 20893696,
+      "lastModified": "2026-11-30T07:30:12.264Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1180.db",
+      "bytes": 5267456,
+      "lastModified": "2026-11-16T04:31:06.909Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11812.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:51:45.067Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11816.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:40:16.231Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11896.db",
+      "bytes": 22642688,
+      "lastModified": "2026-12-04T06:52:05.918Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p11924.db",
+      "bytes": 54771712,
+      "lastModified": "2026-11-29T07:57:44.622Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12004.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T04:53:03.474Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12008.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T07:01:46.988Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12020.db",
+      "bytes": 2392064,
+      "lastModified": "2026-12-01T04:42:13.168Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12028.db",
+      "bytes": 36655104,
+      "lastModified": "2026-11-28T07:25:23.937Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12100.db",
+      "bytes": 107134976,
+      "lastModified": "2026-11-30T04:57:35.325Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12164.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T08:20:31.955Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12184.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:50:01.067Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12252.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:30:54.176Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12280.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-30T05:28:05.756Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12296.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T16:22:40.415Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12320.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:56:28.910Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12328.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T11:01:18.035Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12352.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T04:25:40.035Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12380.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:15:42.135Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12416.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T19:25:00.516Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12484.db",
+      "bytes": 30806016,
+      "lastModified": "2026-11-30T04:54:25.936Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12496.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:15:45.024Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12508.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:04:34.158Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12532.db",
+      "bytes": 20017152,
+      "lastModified": "2026-11-28T08:25:52.768Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12560.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:41:05.174Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12576.db",
+      "bytes": 20697088,
+      "lastModified": "2026-11-30T05:01:41.735Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12592.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T04:23:26.152Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1260.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:53:11.312Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12620.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T06:03:06.814Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12624.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:52:50.839Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12628.db",
+      "bytes": 33509376,
+      "lastModified": "2026-12-04T15:14:33.838Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12676.db",
+      "bytes": 43761664,
+      "lastModified": "2026-12-04T07:47:38.814Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12704.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:27:04.820Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12728.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:32:11.201Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12752.db",
+      "bytes": 30670848,
+      "lastModified": "2026-11-30T04:25:53.630Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12840.db",
+      "bytes": 19718144,
+      "lastModified": "2026-11-28T08:31:16.246Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12864.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T06:39:01.229Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12924.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-16T17:19:06.354Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12940.db",
+      "bytes": 20697088,
+      "lastModified": "2026-11-29T15:04:30.950Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12968.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T16:16:04.978Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12992.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:26:07.198Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p12996.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:27:32.532Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13052.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T13:37:12.007Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13060.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T17:21:15.488Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13072.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:37:11.588Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13128.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:22:28.573Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13224.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-16T14:05:54.093Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13236.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:27:31.463Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13240.db",
+      "bytes": 2383872,
+      "lastModified": "2026-11-15T19:01:04.068Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13248.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T05:16:12.532Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13252.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T11:01:18.082Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13276.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T10:41:17.202Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13284.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:18:40.395Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13292.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:34:49.526Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13384.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:27:55.384Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13424.db",
+      "bytes": 5451776,
+      "lastModified": "2026-11-16T12:10:55.475Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13448.db",
+      "bytes": 40878080,
+      "lastModified": "2026-11-30T07:58:27.243Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p13572.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T04:28:28.901Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13592.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:09:32.070Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13604.db",
+      "bytes": 28266496,
+      "lastModified": "2026-11-29T07:39:42.281Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13616.db",
+      "bytes": 22208512,
+      "lastModified": "2026-11-30T05:01:00.634Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13648.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:53:11.060Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13660.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T05:35:57.587Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13708.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T05:24:21.631Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13720.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T08:23:32.289Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13736.db",
+      "bytes": 23912448,
+      "lastModified": "2026-12-04T06:51:56.390Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13748.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-26T14:15:04.121Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13772.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-05T02:12:48.585Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13800.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T08:36:23.103Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13828.db",
+      "bytes": 40714240,
+      "lastModified": "2026-11-30T05:09:06.516Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13856.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:51:40.215Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13864.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-16T12:21:27.658Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13884.db",
+      "bytes": 19406848,
+      "lastModified": "2026-11-28T07:00:20.206Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13920.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T04:53:10.018Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13964.db",
+      "bytes": 21483520,
+      "lastModified": "2026-11-30T05:20:55.645Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p13984.db",
+      "bytes": 66490368,
+      "lastModified": "2026-11-29T14:54:11.896Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14108.db",
+      "bytes": 75882496,
+      "lastModified": "2026-11-29T15:00:20.597Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14112.db",
+      "bytes": 30670848,
+      "lastModified": "2026-11-30T04:25:26.092Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14116.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:41:03.532Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14160.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T04:47:52.171Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14180.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T11:01:17.601Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14248.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T04:26:50.633Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14280.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T07:48:26.764Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14324.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T07:24:54.117Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14356.db",
+      "bytes": 2396160,
+      "lastModified": "2026-11-16T08:46:47.610Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14396.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T08:01:32.192Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14460.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-30T05:07:19.090Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14476.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-28T08:31:27.806Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14520.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:04:13.615Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14524.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:30:30.199Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14528.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-30T05:07:01.386Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14544.db",
+      "bytes": 30654464,
+      "lastModified": "2026-11-30T04:08:11.284Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14564.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T04:29:29.412Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14568.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:55:02.720Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14652.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:52:02.425Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14660.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T07:39:28.002Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14696.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:53:52.165Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14704.db",
+      "bytes": 2908160,
+      "lastModified": "2026-11-28T07:53:14.616Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14708.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:58:33.020Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14752.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:02:54.700Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14756.db",
+      "bytes": 2392064,
+      "lastModified": "2026-12-01T06:52:07.113Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14788.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:49:32.474Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14792.db",
+      "bytes": 40714240,
+      "lastModified": "2026-11-30T04:53:55.152Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14796.db",
+      "bytes": 5267456,
+      "lastModified": "2026-11-16T04:39:02.847Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14844.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T05:00:23.798Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14856.db",
+      "bytes": 30683136,
+      "lastModified": "2026-11-30T04:39:30.212Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14928.db",
+      "bytes": 107560960,
+      "lastModified": "2026-11-30T07:33:02.693Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14940.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:49:39.990Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14968.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T05:00:55.197Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p14996.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:28:21.583Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1500.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:49:31.382Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15028.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:55:03.300Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1504.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:39:08.508Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15056.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T07:23:23.347Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15068.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:04:43.347Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15092.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-16T14:06:43.312Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15096.db",
+      "bytes": 20090880,
+      "lastModified": "2026-11-29T04:55:38.351Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15104.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T15:53:36.747Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15112.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T05:43:47.994Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15136.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T13:35:30.625Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15152.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T04:49:01.782Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15156.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-30T07:37:46.959Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15164.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:02:54.669Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15180.db",
+      "bytes": 36839424,
+      "lastModified": "2026-11-29T05:38:30.734Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15184.db",
+      "bytes": 22392832,
+      "lastModified": "2026-11-30T05:22:30.758Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15304.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T04:52:52.423Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15380.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:51:38.101Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15384.db",
+      "bytes": 58167296,
+      "lastModified": "2026-11-30T04:47:32.975Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15396.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:38:45.227Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15400.db",
+      "bytes": 28266496,
+      "lastModified": "2026-11-29T08:04:46.055Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15404.db",
+      "bytes": 48209920,
+      "lastModified": "2026-11-30T02:30:48.637Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15432.db",
+      "bytes": 58929152,
+      "lastModified": "2026-11-29T14:52:44.408Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15444.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T06:51:46.051Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15468.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:45:28.287Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15508.db",
+      "bytes": 81186816,
+      "lastModified": "2026-12-04T06:54:18.970Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1552.db",
+      "bytes": 30949376,
+      "lastModified": "2026-11-30T05:17:10.284Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15552.db",
+      "bytes": 3026944,
+      "lastModified": "2026-11-28T07:53:53.320Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15588.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-29T07:21:03.818Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15596.db",
+      "bytes": 54517760,
+      "lastModified": "2026-11-28T14:38:22.426Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15604.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-06T04:24:08.659Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15636.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:12:08.536Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1564.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T16:54:01.119Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15684.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T04:52:55.187Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15724.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T17:06:07.894Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15780.db",
+      "bytes": 22392832,
+      "lastModified": "2026-11-30T07:30:43.212Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15836.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:27:33.360Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15868.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-29T05:37:27.819Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15900.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T18:35:51.399Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15908.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-29T06:09:07.349Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p15916.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:05:04.933Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p1600.db",
+      "bytes": 65482752,
+      "lastModified": "2026-12-04T08:35:15.824Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16000.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:02:52.930Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16020.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:09:32.030Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16044.db",
+      "bytes": 65646592,
+      "lastModified": "2026-12-05T08:39:59.198Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16072.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T18:38:06.592Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1608.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:49:32.291Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16100.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-26T14:08:07.498Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16124.db",
+      "bytes": 5459968,
+      "lastModified": "2026-11-16T13:26:29.094Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16152.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T19:00:53.136Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16188.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T07:21:31.207Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16220.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T13:35:44.023Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16224.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:35:43.289Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16232.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T03:03:57.943Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16264.db",
+      "bytes": 33447936,
+      "lastModified": "2026-12-04T06:50:52.858Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16336.db",
+      "bytes": 43761664,
+      "lastModified": "2026-12-04T07:09:11.749Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16360.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T19:22:33.544Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16368.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T04:46:08.535Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16396.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-29T07:32:56.893Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16400.db",
+      "bytes": 54517760,
+      "lastModified": "2026-11-28T14:54:12.685Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16444.db",
+      "bytes": 4386816,
+      "lastModified": "2026-11-16T09:22:40.543Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16448.db",
+      "bytes": 2383872,
+      "lastModified": "2026-11-16T04:40:27.213Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16460.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-29T09:03:59.942Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16488.db",
+      "bytes": 2854912,
+      "lastModified": "2026-11-28T07:54:40.869Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16492.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:53:51.927Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16496.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T07:04:30.407Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16500.db",
+      "bytes": 48680960,
+      "lastModified": "2026-11-30T13:41:34.690Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16564.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-29T15:03:57.835Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1660.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-29T05:36:53.822Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16620.db",
+      "bytes": 19406848,
+      "lastModified": "2026-11-28T04:40:52.410Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16660.db",
+      "bytes": 4370432,
+      "lastModified": "2026-11-28T04:22:34.849Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16664.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:22:39.912Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16744.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T18:35:52.699Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16784.db",
+      "bytes": 4370432,
+      "lastModified": "2026-11-28T05:10:42.631Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16888.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T05:28:30.536Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16900.db",
+      "bytes": 19480576,
+      "lastModified": "2026-11-29T07:58:41.589Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16932.db",
+      "bytes": 65482752,
+      "lastModified": "2026-12-04T06:54:49.357Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p16940.db",
+      "bytes": 48209920,
+      "lastModified": "2026-11-29T15:03:28.148Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1700.db",
+      "bytes": 30670848,
+      "lastModified": "2026-11-30T04:24:57.639Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17004.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-28T08:32:28.931Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1708.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-29T08:03:22.386Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17108.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T07:53:27.856Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17200.db",
+      "bytes": 11497472,
+      "lastModified": "2026-11-30T02:50:54.603Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17276.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T04:26:19.164Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1728.db",
+      "bytes": 20652032,
+      "lastModified": "2026-11-30T02:51:18.115Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17304.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:53:50.624Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17316.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-30T07:34:36.931Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17344.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T17:25:47.484Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17364.db",
+      "bytes": 24727552,
+      "lastModified": "2026-12-04T06:52:24.361Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17380.db",
+      "bytes": 2949120,
+      "lastModified": "2026-11-16T17:20:12.724Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17388.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:22:39.938Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17392.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:32:11.013Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17496.db",
+      "bytes": 30674944,
+      "lastModified": "2026-11-29T15:04:50.051Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17532.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T06:39:22.678Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17544.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:49:36.844Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17552.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:12:43.596Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17560.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T05:56:16.154Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17640.db",
+      "bytes": 11591680,
+      "lastModified": "2026-11-30T13:47:57.272Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17652.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:26:23.505Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17656.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-30T07:37:42.744Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17740.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-30T07:36:18.314Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17764.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-29T05:29:37.644Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17796.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-30T05:05:15.479Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17832.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-16T17:17:54.481Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17836.db",
+      "bytes": 107134976,
+      "lastModified": "2026-11-29T15:02:13.871Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17856.db",
+      "bytes": 41082880,
+      "lastModified": "2026-11-30T05:30:06.847Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17896.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-28T08:32:41.487Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17912.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T07:23:59.813Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17916.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:56:27.340Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p17964.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-30T05:26:47.212Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18024.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-29T05:37:38.954Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18040.db",
+      "bytes": 28069888,
+      "lastModified": "2026-11-30T04:54:05.119Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18044.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:16:42.078Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18096.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T19:14:24.991Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18272.db",
+      "bytes": 27959296,
+      "lastModified": "2026-11-28T04:42:46.226Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18312.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:27:55.384Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18340.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T04:52:06.798Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18444.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:54:05.880Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18548.db",
+      "bytes": 20881408,
+      "lastModified": "2026-11-30T05:23:09.223Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18552.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T10:53:58.397Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18564.db",
+      "bytes": 29503488,
+      "lastModified": "2026-11-29T09:02:04.219Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18604.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-29T07:29:33.153Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18608.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T08:49:41.920Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18616.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-26T13:53:56.357Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18624.db",
+      "bytes": 74362880,
+      "lastModified": "2026-11-29T14:57:23.874Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18632.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-05T06:39:50.506Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18656.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T04:52:12.626Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18712.db",
+      "bytes": 89677824,
+      "lastModified": "2026-11-29T15:36:23.225Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p1872.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T04:24:44.292Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18728.db",
+      "bytes": 37191680,
+      "lastModified": "2026-11-28T08:09:57.754Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18748.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T18:01:02.249Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18788.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-16T18:55:26.481Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18800.db",
+      "bytes": 54771712,
+      "lastModified": "2026-11-29T06:51:05.259Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18848.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T19:01:51.728Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1892.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:10:07.613Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18960.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T07:05:18.767Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18972.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:19:22.820Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p18996.db",
+      "bytes": 74362880,
+      "lastModified": "2026-11-29T14:58:40.295Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19100.db",
+      "bytes": 3817472,
+      "lastModified": "2026-11-28T04:15:43.011Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1916.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:49:36.052Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19176.db",
+      "bytes": 12173312,
+      "lastModified": "2026-12-05T02:27:33.545Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p19296.db",
+      "bytes": 20893696,
+      "lastModified": "2026-11-30T13:45:07.232Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19312.db",
+      "bytes": 24727552,
+      "lastModified": "2026-12-04T08:33:01.541Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19340.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:48:08.793Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19372.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-16T14:07:48.102Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19384.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:28:21.567Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19404.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:02:52.876Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19472.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T04:52:51.550Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1952.db",
+      "bytes": 5529600,
+      "lastModified": "2026-12-04T05:58:08.497Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19564.db",
+      "bytes": 66490368,
+      "lastModified": "2026-11-29T14:55:45.833Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19572.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T03:23:50.840Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19580.db",
+      "bytes": 36667392,
+      "lastModified": "2026-11-28T07:56:08.419Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19584.db",
+      "bytes": 5267456,
+      "lastModified": "2026-11-16T04:36:38.859Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p1960.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:51:45.000Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19612.db",
+      "bytes": 33705984,
+      "lastModified": "2026-12-05T08:42:35.826Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19648.db",
+      "bytes": 5480448,
+      "lastModified": "2026-11-28T07:51:48.432Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19688.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T05:09:45.347Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19732.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-29T07:27:51.556Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19772.db",
+      "bytes": 33476608,
+      "lastModified": "2026-12-04T05:57:56.547Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19784.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T15:02:52.644Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19796.db",
+      "bytes": 20103168,
+      "lastModified": "2026-11-29T08:56:57.010Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19824.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-30T04:53:09.132Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19828.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:01:44.914Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19836.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:08:24.937Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19860.db",
+      "bytes": 22208512,
+      "lastModified": "2026-11-29T15:04:31.477Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19880.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-06T04:24:03.039Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19952.db",
+      "bytes": 20893696,
+      "lastModified": "2026-11-30T07:57:48.801Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19956.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-30T02:48:29.749Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p19988.db",
+      "bytes": 33607680,
+      "lastModified": "2026-12-05T07:13:15.153Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20000.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-26T13:59:38.174Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20036.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-30T04:52:52.682Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20048.db",
+      "bytes": 21925888,
+      "lastModified": "2026-11-30T05:22:10.179Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20060.db",
+      "bytes": 4980736,
+      "lastModified": "2026-11-15T18:58:56.695Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20064.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T17:16:17.416Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20068.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T16:40:22.421Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20112.db",
+      "bytes": 24010752,
+      "lastModified": "2026-12-05T08:40:14.215Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2020.db",
+      "bytes": 19488768,
+      "lastModified": "2026-11-29T04:52:55.627Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2024.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:09:31.136Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20312.db",
+      "bytes": 28131328,
+      "lastModified": "2026-11-28T07:55:34.016Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20344.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T17:13:16.903Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20400.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T03:23:36.767Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20452.db",
+      "bytes": 4853760,
+      "lastModified": "2026-11-15T18:33:24.334Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20468.db",
+      "bytes": 37191680,
+      "lastModified": "2026-11-28T08:31:05.058Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20472.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:28:06.840Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20488.db",
+      "bytes": 93212672,
+      "lastModified": "2026-12-04T06:59:29.831Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20492.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:05:05.466Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20496.db",
+      "bytes": 30670848,
+      "lastModified": "2026-11-30T04:10:17.237Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20500.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:56:29.059Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20536.db",
+      "bytes": 5472256,
+      "lastModified": "2026-11-16T14:09:41.517Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20560.db",
+      "bytes": 67878912,
+      "lastModified": "2026-12-05T07:01:13.261Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20604.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:49:32.492Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20608.db",
+      "bytes": 20840448,
+      "lastModified": "2026-11-30T13:46:16.306Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20668.db",
+      "bytes": 23912448,
+      "lastModified": "2026-12-04T05:57:43.139Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20688.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T05:09:42.431Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20696.db",
+      "bytes": 2953216,
+      "lastModified": "2026-11-28T07:53:01.306Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20700.db",
+      "bytes": 4853760,
+      "lastModified": "2026-11-15T18:35:00.762Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20728.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T07:23:05.969Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20772.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T11:01:18.102Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20780.db",
+      "bytes": 2383872,
+      "lastModified": "2026-11-15T18:36:05.129Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2080.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T05:00:01.471Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20832.db",
+      "bytes": 107565056,
+      "lastModified": "2026-11-30T05:18:54.229Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20852.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-29T07:34:43.121Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20900.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-29T06:11:22.646Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2092.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-04T05:56:29.471Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20940.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T18:36:49.973Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p20996.db",
+      "bytes": 3051520,
+      "lastModified": "2026-12-04T06:58:18.418Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21048.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T07:05:00.871Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21060.db",
+      "bytes": 2994176,
+      "lastModified": "2026-12-04T06:57:57.537Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21080.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T06:22:21.619Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21108.db",
+      "bytes": 48209920,
+      "lastModified": "2026-11-29T14:41:50.512Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21144.db",
+      "bytes": 23695360,
+      "lastModified": "2026-12-04T05:50:13.560Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21176.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T07:22:48.346Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21248.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T08:24:55.517Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21256.db",
+      "bytes": 60420096,
+      "lastModified": "2026-11-30T05:14:04.967Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21296.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T08:36:28.106Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21324.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:33:02.668Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21380.db",
+      "bytes": 19488768,
+      "lastModified": "2026-11-29T05:26:21.062Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21392.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:16:00.309Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21412.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T04:29:39.316Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21448.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T04:26:40.544Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21452.db",
+      "bytes": 152989696,
+      "lastModified": "2026-12-04T07:04:25.832Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21464.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:09:31.221Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21492.db",
+      "bytes": 2891776,
+      "lastModified": "2026-11-16T13:28:59.165Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21548.db",
+      "bytes": 30953472,
+      "lastModified": "2026-11-30T07:31:01.599Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21572.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:41:39.843Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21600.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-29T08:01:49.442Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21636.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:42:05.590Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21660.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:12:40.638Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21672.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:56:18.868Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21676.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:32:11.202Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21692.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T07:04:45.660Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21704.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T07:58:25.178Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21712.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:34:54.939Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21744.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T04:29:16.996Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21780.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T04:52:53.504Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21820.db",
+      "bytes": 22024192,
+      "lastModified": "2026-12-05T07:02:30.093Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21844.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T13:47:59.520Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2188.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:38:41.967Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21900.db",
+      "bytes": 50733056,
+      "lastModified": "2026-11-30T07:57:59.175Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21916.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T16:31:06.161Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21936.db",
+      "bytes": 4980736,
+      "lastModified": "2026-11-15T19:03:40.171Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2196.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T16:55:13.539Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p21992.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:01:24.490Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22060.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:28:48.084Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22080.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-30T05:00:38.863Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22132.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-29T06:10:26.636Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22140.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T19:00:52.230Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2216.db",
+      "bytes": 30674944,
+      "lastModified": "2026-11-30T05:01:24.282Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22172.db",
+      "bytes": 27291648,
+      "lastModified": "2026-12-04T06:47:52.456Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p22176.db",
+      "bytes": 36679680,
+      "lastModified": "2026-11-28T08:36:53.395Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22212.db",
+      "bytes": 2891776,
+      "lastModified": "2026-11-16T13:19:35.009Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22256.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-30T04:52:52.677Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22332.db",
+      "bytes": 23695360,
+      "lastModified": "2026-12-04T06:50:36.228Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22428.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:22:31.503Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22484.db",
+      "bytes": 2904064,
+      "lastModified": "2026-12-04T06:59:09.039Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22500.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T15:56:26.637Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22512.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-16T14:04:47.742Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22536.db",
+      "bytes": 10903552,
+      "lastModified": "2026-11-29T06:34:09.251Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22544.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T08:42:32.957Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22624.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:27:55.892Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22668.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:55:02.131Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22672.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T04:53:10.892Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22676.db",
+      "bytes": 20856832,
+      "lastModified": "2026-11-29T09:01:43.889Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22680.db",
+      "bytes": 48209920,
+      "lastModified": "2026-11-30T04:55:58.950Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22740.db",
+      "bytes": 2392064,
+      "lastModified": "2026-12-04T04:53:08.320Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22776.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T08:36:23.896Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22780.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:02:43.186Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22796.db",
+      "bytes": 28266496,
+      "lastModified": "2026-11-29T06:12:24.647Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22896.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T04:29:04.392Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22916.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:19:20.625Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22948.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:22:29.888Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22968.db",
+      "bytes": 2924544,
+      "lastModified": "2026-11-16T12:13:21.848Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22976.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-30T05:07:55.259Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22984.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-30T07:36:28.981Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p22992.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:52:46.910Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23000.db",
+      "bytes": 19791872,
+      "lastModified": "2026-11-29T05:25:11.752Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2304.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T04:53:10.090Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23140.db",
+      "bytes": 31084544,
+      "lastModified": "2026-11-30T07:38:05.101Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23212.db",
+      "bytes": 19480576,
+      "lastModified": "2026-11-29T06:34:50.753Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23220.db",
+      "bytes": 29642752,
+      "lastModified": "2026-11-29T09:04:26.754Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23232.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T08:49:11.520Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23236.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T09:03:48.529Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23244.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T04:51:51.946Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23276.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T04:52:22.559Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23304.db",
+      "bytes": 30953472,
+      "lastModified": "2026-11-30T05:22:54.841Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23388.db",
+      "bytes": 5529600,
+      "lastModified": "2026-12-04T06:57:08.751Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23400.db",
+      "bytes": 51707904,
+      "lastModified": "2026-11-30T13:45:00.732Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p23416.db",
+      "bytes": 19656704,
+      "lastModified": "2026-11-28T07:47:31.827Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23440.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T02:51:38.526Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23456.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:31:58.849Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2348.db",
+      "bytes": 60420096,
+      "lastModified": "2026-11-30T05:21:55.713Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23492.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-29T05:36:23.570Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23528.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:02:44.386Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23572.db",
+      "bytes": 19791872,
+      "lastModified": "2026-11-29T06:52:47.601Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23576.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:20:56.989Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23608.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-30T05:28:51.914Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23700.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:55:25.086Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23728.db",
+      "bytes": 19406848,
+      "lastModified": "2026-11-28T06:59:12.047Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23800.db",
+      "bytes": 36839424,
+      "lastModified": "2026-11-30T13:47:42.640Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23804.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:28:06.615Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23820.db",
+      "bytes": 2383872,
+      "lastModified": "2026-11-16T04:28:18.467Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23824.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:48:36.260Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23856.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:39:05.737Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23860.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T08:21:13.117Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23892.db",
+      "bytes": 4427776,
+      "lastModified": "2026-12-04T06:58:58.334Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23896.db",
+      "bytes": 45027328,
+      "lastModified": "2026-12-04T06:59:02.823Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23920.db",
+      "bytes": 30150656,
+      "lastModified": "2026-11-30T13:40:44.077Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p23960.db",
+      "bytes": 33734656,
+      "lastModified": "2026-12-06T04:30:55.721Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24000.db",
+      "bytes": 21983232,
+      "lastModified": "2026-12-01T04:49:49.240Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24024.db",
+      "bytes": 4395008,
+      "lastModified": "2026-11-28T07:54:17.080Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24036.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:53:56.210Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24044.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T13:35:19.916Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24060.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-30T04:37:38.868Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24076.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-29T05:37:14.977Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24080.db",
+      "bytes": 31862784,
+      "lastModified": "2026-12-04T08:34:10.085Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24092.db",
+      "bytes": 30949376,
+      "lastModified": "2026-11-30T07:56:35.815Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24100.db",
+      "bytes": 5365760,
+      "lastModified": "2026-11-16T10:55:22.095Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24116.db",
+      "bytes": 43761664,
+      "lastModified": "2026-12-04T06:49:11.439Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24140.db",
+      "bytes": 36839424,
+      "lastModified": "2026-11-29T06:12:57.847Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24152.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T04:52:32.940Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24156.db",
+      "bytes": 21925888,
+      "lastModified": "2026-11-30T07:30:12.759Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24176.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T05:00:08.278Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24236.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T05:09:36.087Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24252.db",
+      "bytes": 48680960,
+      "lastModified": "2026-11-30T05:17:31.072Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24264.db",
+      "bytes": 23871488,
+      "lastModified": "2026-12-01T04:43:09.566Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24272.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T04:17:47.346Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24288.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-29T06:35:17.990Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24292.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:31:45.000Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24304.db",
+      "bytes": 29642752,
+      "lastModified": "2026-11-29T08:57:24.324Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24360.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:30:33.984Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24380.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:15:45.921Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24392.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T19:03:13.469Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24460.db",
+      "bytes": 54771712,
+      "lastModified": "2026-11-29T06:06:40.254Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24520.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T04:53:10.883Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24524.db",
+      "bytes": 36839424,
+      "lastModified": "2026-11-29T07:42:58.799Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24528.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:31:51.604Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24564.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:53:09.064Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24892.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-04T15:00:15.307Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p24904.db",
+      "bytes": 23695360,
+      "lastModified": "2026-12-04T05:49:28.692Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25288.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-06T04:24:01.623Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25356.db",
+      "bytes": 19435520,
+      "lastModified": "2026-11-28T14:23:36.973Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2540.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-26T14:04:24.215Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25444.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T08:36:28.047Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25484.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T08:28:06.820Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25548.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T04:17:19.406Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25836.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:41:10.131Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p25868.db",
+      "bytes": 5472256,
+      "lastModified": "2026-12-01T04:46:26.440Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26380.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T05:48:52.354Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26396.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:12:43.452Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26484.db",
+      "bytes": 33476608,
+      "lastModified": "2026-12-04T06:53:02.452Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26664.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-06T04:24:08.699Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26736.db",
+      "bytes": 33607680,
+      "lastModified": "2026-12-05T02:28:57.997Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p26808.db",
+      "bytes": 23695360,
+      "lastModified": "2026-12-04T05:57:22.608Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2696.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-29T08:03:37.111Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2704.db",
+      "bytes": 30949376,
+      "lastModified": "2026-11-30T07:29:12.870Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p27116.db",
+      "bytes": 33431552,
+      "lastModified": "2026-12-04T04:56:38.369Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p27416.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T14:59:43.709Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p27484.db",
+      "bytes": 2473984,
+      "lastModified": "2026-12-06T04:24:19.712Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2796.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T06:07:23.414Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2808.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-30T05:06:41.468Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2848.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:27:56.190Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2864.db",
+      "bytes": 2949120,
+      "lastModified": "2026-11-16T14:08:36.763Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p2936.db",
+      "bytes": 28127232,
+      "lastModified": "2026-11-29T06:54:56.160Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3012.db",
+      "bytes": 31084544,
+      "lastModified": "2026-11-30T05:29:39.244Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3052.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T02:59:48.081Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3092.db",
+      "bytes": 20893696,
+      "lastModified": "2026-11-30T13:45:01.045Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3112.db",
+      "bytes": 2383872,
+      "lastModified": "2026-11-16T04:09:41.679Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3140.db",
+      "bytes": 2920448,
+      "lastModified": "2026-11-28T08:32:18.859Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3168.db",
+      "bytes": 22597632,
+      "lastModified": "2026-12-01T06:10:00.625Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3220.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:42:22.322Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3240.db",
+      "bytes": 2891776,
+      "lastModified": "2026-11-16T13:14:56.559Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3248.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-15T19:00:52.058Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3292.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:57:57.509Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3324.db",
+      "bytes": 5234688,
+      "lastModified": "2026-11-16T04:11:57.741Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3372.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-30T04:37:03.605Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3436.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:22:16.980Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3480.db",
+      "bytes": 22024192,
+      "lastModified": "2026-12-04T06:52:38.422Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3536.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T04:28:52.927Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3564.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T06:35:03.693Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3572.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:12:08.952Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p372.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:48:09.543Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3720.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-29T08:03:54.502Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3888.db",
+      "bytes": 2965504,
+      "lastModified": "2026-11-30T05:27:49.035Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3912.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-30T05:28:38.230Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3952.db",
+      "bytes": 2895872,
+      "lastModified": "2026-11-28T04:26:30.378Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p3968.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T04:54:11.371Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4060.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-28T07:05:32.087Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4188.db",
+      "bytes": 21983232,
+      "lastModified": "2026-12-01T04:48:09.183Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4192.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-29T07:31:11.771Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4212.db",
+      "bytes": 2392064,
+      "lastModified": "2026-12-01T04:12:24.739Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4288.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:15:44.891Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4368.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:28:07.853Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4432.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T07:23:43.794Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4740.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:12:06.160Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4752.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:55:25.072Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4860.db",
+      "bytes": 22048768,
+      "lastModified": "2026-12-05T08:40:52.561Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4984.db",
+      "bytes": 54362112,
+      "lastModified": "2026-11-28T14:31:19.385Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p4996.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:27:32.565Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5008.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T15:02:44.408Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5028.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:40:15.538Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5064.db",
+      "bytes": 60420096,
+      "lastModified": "2026-11-30T07:33:12.685Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5112.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T14:59:15.169Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5184.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-16T13:25:33.915Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5196.db",
+      "bytes": 30670848,
+      "lastModified": "2026-11-30T04:55:22.088Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5272.db",
+      "bytes": 5435392,
+      "lastModified": "2026-11-28T05:11:42.109Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5332.db",
+      "bytes": 65478656,
+      "lastModified": "2026-12-05T06:56:45.969Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5348.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-29T07:26:17.502Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5388.db",
+      "bytes": 3039232,
+      "lastModified": "2026-11-30T05:28:21.800Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5420.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T13:35:44.260Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5436.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T07:55:39.344Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5468.db",
+      "bytes": 28119040,
+      "lastModified": "2026-11-28T05:18:44.468Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5472.db",
+      "bytes": 48209920,
+      "lastModified": "2026-11-30T04:35:51.006Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5508.db",
+      "bytes": 40513536,
+      "lastModified": "2026-11-29T15:04:41.441Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p5580.db",
+      "bytes": 33570816,
+      "lastModified": "2026-12-05T02:26:53.305Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5692.db",
+      "bytes": 21925888,
+      "lastModified": "2026-11-30T07:57:40.438Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5724.db",
+      "bytes": 2842624,
+      "lastModified": "2026-11-16T18:59:34.092Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p576.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T07:06:51.695Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5764.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T04:42:27.323Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p5900.db",
+      "bytes": 5267456,
+      "lastModified": "2026-11-16T04:27:37.094Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p600.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T06:53:05.624Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6036.db",
+      "bytes": 28143616,
+      "lastModified": "2026-11-28T08:36:25.146Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6068.db",
+      "bytes": 30654464,
+      "lastModified": "2026-11-30T03:57:11.047Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6080.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T15:56:35.775Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6128.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:25:51.454Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6132.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T10:54:56.487Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6176.db",
+      "bytes": 2940928,
+      "lastModified": "2026-11-28T05:09:47.809Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6272.db",
+      "bytes": 20881408,
+      "lastModified": "2026-11-30T07:30:51.653Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6328.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-30T02:50:10.741Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6340.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:22:37.442Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6344.db",
+      "bytes": 20652032,
+      "lastModified": "2026-11-30T04:38:37.226Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6400.db",
+      "bytes": 23912448,
+      "lastModified": "2026-12-05T06:58:53.244Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6452.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:04:12.170Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6484.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:11:21.228Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6580.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-16T09:17:43.048Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p660.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:42:05.606Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6716.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T05:06:21.251Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6732.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T08:42:23.319Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6736.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T04:23:33.601Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6764.db",
+      "bytes": 30806016,
+      "lastModified": "2026-11-30T05:08:45.187Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6836.db",
+      "bytes": 28266496,
+      "lastModified": "2026-11-29T05:38:10.929Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6864.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:41:05.111Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6868.db",
+      "bytes": 97742848,
+      "lastModified": "2026-11-30T04:46:43.722Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6972.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:48:08.890Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6984.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:30:30.215Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p6992.db",
+      "bytes": 19656704,
+      "lastModified": "2026-11-28T07:51:31.361Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7052.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T05:21:53.417Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7084.db",
+      "bytes": 20705280,
+      "lastModified": "2026-11-29T15:04:11.764Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7164.db",
+      "bytes": 20881408,
+      "lastModified": "2026-11-30T07:58:29.265Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7196.db",
+      "bytes": 3014656,
+      "lastModified": "2026-11-28T05:09:47.591Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7412.db",
+      "bytes": 4407296,
+      "lastModified": "2026-11-30T05:07:39.371Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7520.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:30:30.210Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7544.db",
+      "bytes": 4382720,
+      "lastModified": "2026-11-28T06:58:16.941Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7580.db",
+      "bytes": 21983232,
+      "lastModified": "2026-12-01T04:51:44.451Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7844.db",
+      "bytes": 48680960,
+      "lastModified": "2026-11-30T07:29:18.702Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7848.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:39:06.551Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7932.db",
+      "bytes": 2867200,
+      "lastModified": "2026-11-29T06:11:37.486Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7936.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T07:02:34.284Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7976.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T07:27:45.361Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p7996.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-30T07:55:22.850Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8064.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T04:51:27.181Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8184.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-28T08:29:16.188Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8248.db",
+      "bytes": 5468160,
+      "lastModified": "2026-11-28T07:03:58.481Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8280.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-30T07:54:14.673Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8296.db",
+      "bytes": 27987968,
+      "lastModified": "2026-11-28T08:17:59.392Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8456.db",
+      "bytes": 2437120,
+      "lastModified": "2026-12-04T06:49:51.998Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8484.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:22:28.995Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8544.db",
+      "bytes": 39903232,
+      "lastModified": "2026-11-30T13:48:50.729Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p8548.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-01T04:42:03.363Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8552.db",
+      "bytes": 2392064,
+      "lastModified": "2026-11-28T07:21:11.914Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8696.db",
+      "bytes": 19480576,
+      "lastModified": "2026-11-29T06:55:53.518Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8712.db",
+      "bytes": 51515392,
+      "lastModified": "2026-12-04T06:50:56.722Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8796.db",
+      "bytes": 24825856,
+      "lastModified": "2026-12-05T08:40:37.721Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8804.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:37:57.729Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8888.db",
+      "bytes": 5492736,
+      "lastModified": "2026-11-30T04:51:45.018Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8912.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-04T04:52:55.087Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p8924.db",
+      "bytes": 22024192,
+      "lastModified": "2026-12-04T08:33:16.389Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9076.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T09:15:56.046Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9140.db",
+      "bytes": 1429504,
+      "lastModified": "2026-11-30T13:49:53.625Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9192.db",
+      "bytes": 2928640,
+      "lastModified": "2026-12-04T06:57:57.539Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p920.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:57:36.373Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p932.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T16:55:03.314Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9464.db",
+      "bytes": 5365760,
+      "lastModified": "2026-11-16T09:24:55.893Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9516.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T11:06:15.001Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9616.db",
+      "bytes": 48680960,
+      "lastModified": "2026-11-30T07:56:41.858Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9624.db",
+      "bytes": 2293760,
+      "lastModified": "2026-11-16T04:29:03.472Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_p9760.db",
+      "bytes": 30953472,
+      "lastModified": "2026-11-30T07:58:18.081Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": true,
+      "hasShm": true
+    },
+    {
+      "file": "data/fbm_test_p9780.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T02:12:40.067Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s1_app_boundary.db",
+      "bytes": 56516608,
+      "lastModified": "2026-11-30T15:20:12.641Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s3_sqlite_verify.db",
+      "bytes": 58118144,
+      "lastModified": "2026-11-30T15:46:18.617Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s7_sqlite.db",
+      "bytes": 46759936,
+      "lastModified": "2026-12-06T04:27:08.806Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_3_fin_idem_1796457562210.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:59:22.701Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_3_fin_idem_1796457571977.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:59:32.464Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_3_fin_idem_1796457606037.db",
+      "bytes": 2387968,
+      "lastModified": "2026-12-05T08:00:06.823Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_3_hist_retire_1796457561463.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:59:22.172Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_3_hist_retire_1796457571383.db",
+      "bytes": 2293760,
+      "lastModified": "2026-12-05T07:59:31.932Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    },
+    {
+      "file": "data/fbm_test_s8_run_a.db",
+      "bytes": 164487168,
+      "lastModified": "2026-12-06T04:28:33.150Z",
+      "classification": "DISPOSABLE_TEST_DB",
+      "hasWal": false,
+      "hasShm": false
+    }
+  ]
+}

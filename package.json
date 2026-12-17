@@ -1,0 +1,26 @@
+{
+  "name": "fbm-game-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-platform realistic Football Manager simulation game engine and data pipeline",
+  "scripts": {
+    "build": "pnpm --filter \"@fbm/*\" run build",
+    "test": "pnpm --filter \"@fbm/*\" run test",
+    "lint": "pnpm --filter \"@fbm/*\" run lint",
+    "pipeline": "python apps/pipeline/main.py",
+    "diagnose": "node tools/diagnose/cli.mjs",
+    "diagnose:quick": "node tools/diagnose/cli.mjs quick",
+    "diagnose:test": "node tools/diagnose/cli.mjs test",
+    "diagnose:coverage": "node tools/diagnose/cli.mjs coverage",
+    "diagnose:db": "node tools/diagnose/cli.mjs db",
+    "diagnose:db-runtime": "node tools/diagnose/cli.mjs db-runtime",
+    "diagnose:api": "node tools/diagnose/cli.mjs api",
+    "diagnose:season": "node tools/diagnose/cli.mjs season",
+    "diagnose:inventory": "node tools/diagnose/cli.mjs inventory",
+    "diagnose:baseline": "node tools/diagnose/cli.mjs baseline",
+    "diagnose:cleanup": "node tools/diagnose/cli.mjs cleanup"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "generatedAt": "2026-11-30T06:15:23.935Z",
+  "totalEndpoints": 72,
+  "endpoints": [
+    {
+      "method": "GET",
+      "route": "/api/careers",
+      "file": "apps/web/src/app/api/careers/route.ts",
+      "handler": "GET",
+      "startLine": 7,
+      "endLine": 17
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers",
+      "file": "apps/web/src/app/api/careers/route.ts",
+      "handler": "POST",
+      "startLine": 19,
+      "endLine": 39
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]",
+      "file": "apps/web/src/app/api/careers/[saveId]/route.ts",
+      "handler": "GET",
+      "startLine": 6,
+      "endLine": 27
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/academy",
+      "file": "apps/web/src/app/api/careers/[saveId]/academy/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/academy/promote",
+      "file": "apps/web/src/app/api/careers/[saveId]/academy/promote/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 21
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/academy/release",
+      "file": "apps/web/src/app/api/careers/[saveId]/academy/release/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 20
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/advance-day",
+      "file": "apps/web/src/app/api/careers/[saveId]/advance-day/route.ts",
+      "handler": "POST",
+      "startLine": 6,
+      "endLine": 45
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/board",
+      "file": "apps/web/src/app/api/careers/[saveId]/board/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/board/contract/respond",
+      "file": "apps/web/src/app/api/careers/[saveId]/board/contract/respond/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 25
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/dashboard",
+      "file": "apps/web/src/app/api/careers/[saveId]/dashboard/route.ts",
+      "handler": "GET",
+      "startLine": 6,
+      "endLine": 22
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/finances",
+      "file": "apps/web/src/app/api/careers/[saveId]/finances/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/finances",
+      "file": "apps/web/src/app/api/careers/[saveId]/finances/route.ts",
+      "handler": "POST",
+      "startLine": 18,
+      "endLine": 33
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/inbox",
+      "file": "apps/web/src/app/api/careers/[saveId]/inbox/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/inbox/[messageId]/read",
+      "file": "apps/web/src/app/api/careers/[saveId]/inbox/[messageId]/read/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 17
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/infrastructure",
+      "file": "apps/web/src/app/api/careers/[saveId]/infrastructure/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/infrastructure/request",
+      "file": "apps/web/src/app/api/careers/[saveId]/infrastructure/request/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 24
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/jobs",
+      "file": "apps/web/src/app/api/careers/[saveId]/jobs/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/jobs/[vacancyId]/apply",
+      "file": "apps/web/src/app/api/careers/[saveId]/jobs/[vacancyId]/apply/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 17
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/jobs/offers/[offerId]/respond",
+      "file": "apps/web/src/app/api/careers/[saveId]/jobs/offers/[offerId]/respond/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 26
+    },
+    {
+      "method": "PUT",
+      "route": "/api/careers/[saveId]/lineup",
+      "file": "apps/web/src/app/api/careers/[saveId]/lineup/route.ts",
+      "handler": "PUT",
+      "startLine": 5,
+      "endLine": 40
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/manager",
+      "file": "apps/web/src/app/api/careers/[saveId]/manager/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/manager/resign",
+      "file": "apps/web/src/app/api/careers/[saveId]/manager/resign/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 17
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/manager/retire",
+      "file": "apps/web/src/app/api/careers/[saveId]/manager/retire/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 17
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/availability",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/availability/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 21
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/opponent-report",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/opponent-report/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 21
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/preparation",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/preparation/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 21
+    },
+    {
+      "method": "PUT",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/preparation",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/preparation/route.ts",
+      "handler": "PUT",
+      "startLine": 23,
+      "endLine": 51
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/ready",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/ready/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 30
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matchday/[fixtureId]/validate",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/validate/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 21
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matchday/next",
+      "file": "apps/web/src/app/api/careers/[saveId]/matchday/next/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 23
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/events",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/events/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 22
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/post-match",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts",
+      "handler": "GET",
+      "startLine": 101,
+      "endLine": 122
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/post-match",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts",
+      "handler": "PATCH",
+      "startLine": 66,
+      "endLine": 99
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/post-match",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 64
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/report",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/report/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 22
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/route.ts",
+      "handler": "GET",
+      "startLine": 7,
+      "endLine": 17
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/route.ts",
+      "handler": "POST",
+      "startLine": 19,
+      "endLine": 29
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/advance",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/advance/route.ts",
+      "handler": "POST",
+      "startLine": 12,
+      "endLine": 37
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/complete",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/complete/route.ts",
+      "handler": "POST",
+      "startLine": 11,
+      "endLine": 35
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/continue",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/continue/route.ts",
+      "handler": "POST",
+      "startLine": 11,
+      "endLine": 35
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/skip-halftime",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/skip-halftime/route.ts",
+      "handler": "POST",
+      "startLine": 11,
+      "endLine": 35
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/substitute",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/substitute/route.ts",
+      "handler": "POST",
+      "startLine": 20,
+      "endLine": 45
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/session/tactics",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/tactics/route.ts",
+      "handler": "PATCH",
+      "startLine": 23,
+      "endLine": 48
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/simulate",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/simulate/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 38
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/simulation-status",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/simulation-status/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 31
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/matches/[fixtureId]/statistics",
+      "file": "apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/statistics/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 22
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/players/[playerId]",
+      "file": "apps/web/src/app/api/careers/[saveId]/players/[playerId]/route.ts",
+      "handler": "GET",
+      "startLine": 6,
+      "endLine": 33
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/scouting",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 49
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/careers/[saveId]/scouting/assign",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/assign/route.ts",
+      "handler": "DELETE",
+      "startLine": 36,
+      "endLine": 60
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/scouting/assign",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/assign/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 34
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/scouting/network",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/network/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/scouting/players/[playerId]",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/players/[playerId]/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/careers/[saveId]/scouting/shortlist",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts",
+      "handler": "DELETE",
+      "startLine": 43,
+      "endLine": 64
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/scouting/shortlist",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/scouting/shortlist",
+      "file": "apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts",
+      "handler": "POST",
+      "startLine": 20,
+      "endLine": 41
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/squad",
+      "file": "apps/web/src/app/api/careers/[saveId]/squad/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/staff",
+      "file": "apps/web/src/app/api/careers/[saveId]/staff/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/staff/[staffId]/release",
+      "file": "apps/web/src/app/api/careers/[saveId]/staff/[staffId]/release/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 19
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/staff/[staffId]/renew",
+      "file": "apps/web/src/app/api/careers/[saveId]/staff/[staffId]/renew/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 21
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/staff/hire",
+      "file": "apps/web/src/app/api/careers/[saveId]/staff/hire/route.ts",
+      "handler": "POST",
+      "startLine": 5,
+      "endLine": 22
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/tactics",
+      "file": "apps/web/src/app/api/careers/[saveId]/tactics/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 19
+    },
+    {
+      "method": "PUT",
+      "route": "/api/careers/[saveId]/tactics",
+      "file": "apps/web/src/app/api/careers/[saveId]/tactics/route.ts",
+      "handler": "PUT",
+      "startLine": 21,
+      "endLine": 49
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/training",
+      "file": "apps/web/src/app/api/careers/[saveId]/training/route.ts",
+      "handler": "GET",
+      "startLine": 5,
+      "endLine": 16
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/training",
+      "file": "apps/web/src/app/api/careers/[saveId]/training/route.ts",
+      "handler": "POST",
+      "startLine": 18,
+      "endLine": 34
+    },
+    {
+      "method": "GET",
+      "route": "/api/careers/[saveId]/transfers",
+      "file": "apps/web/src/app/api/careers/[saveId]/transfers/route.ts",
+      "handler": "GET",
+      "startLine": 4,
+      "endLine": 18
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/transfers/contracts",
+      "file": "apps/web/src/app/api/careers/[saveId]/transfers/contracts/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 43
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/transfers/finalize",
+      "file": "apps/web/src/app/api/careers/[saveId]/transfers/finalize/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 25
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/transfers/offers",
+      "file": "apps/web/src/app/api/careers/[saveId]/transfers/offers/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 49
+    },
+    {
+      "method": "POST",
+      "route": "/api/careers/[saveId]/transfers/offers/[offerId]/respond",
+      "file": "apps/web/src/app/api/careers/[saveId]/transfers/offers/[offerId]/respond/route.ts",
+      "handler": "POST",
+      "startLine": 4,
+      "endLine": 44
+    },
+    {
+      "method": "GET",
+      "route": "/api/clubs",
+      "file": "apps/web/src/app/api/clubs/route.ts",
+      "handler": "GET",
+      "startLine": 7,
+      "endLine": 36
+    },
+    {
+      "method": "GET",
+      "route": "/api/clubs/[clubId]",
+      "file": "apps/web/src/app/api/clubs/[clubId]/route.ts",
+      "handler": "GET",
+      "startLine": 6,
+      "endLine": 31
+    }
+  ]
+}

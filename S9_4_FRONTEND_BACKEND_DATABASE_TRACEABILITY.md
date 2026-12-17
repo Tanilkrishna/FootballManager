@@ -1,0 +1,11 @@
+# S9.4 — Frontend → Backend → Database Traceability
+
+| Feature | Frontend Component / Page | API Route | Backend Service / Engine | Persistence Effect |
+| --- | --- | --- | --- | --- |
+| Squad Roster, Morale & Contract Metadata | `apps/web/src/app/career/[saveId]/squad/page.tsx` (`Squad Roster` tab), `PlayerProfileModal.tsx` | Existing squad GET endpoint | `SquadService` (`morale` default `70`, `sharpness`, `cumulativeFatigue`, `contractStart`, `contractRemainingMonths`, `loanStatus`, `loan`) | Reads persisted `FootballWorld` player/contract/loan state |
+| Squad Depth & Alerts | `squad/page.tsx` (`Squad Depth` tab) | Existing squad GET endpoint | `SquadService` -> `SquadSelector.getPositionSuitability` -> `depth: { positions, alerts }` | Computed on read from squad attributes & positions |
+| Contract Renewal Negotiation | `PlayerProfileModal.tsx` (inline renewal UI) | `GET .../players/[playerId]/contract`, `POST .../players/[playerId]/contract/renew` | `SquadOperationsService` (`getPlayerContractState`, `handleContractRenewal`) -> `NegotiationEngine.submitContractProposal` / `updateContractProposalStatus` | Persists renewed contract terms & idempotent `SIGNING_BONUS` / `AGENT_FEE` transactions |
+| Incoming Loan Proposal | `apps/web/src/app/career/[saveId]/scouting/page.tsx` (`Make Offer` modal toggle) | Existing transfer/scouting offer API | `TransferMarket.finalizeTransfer()` (`offer.loanDurationMonths`) | Persists loan agreement with accurate `endDate` |
+| Loan Visibility & Recall | `squad/page.tsx` (`Loans` tab, `LOAN` badge), `PlayerProfileModal.tsx` | `POST .../transfers/loans/[loanId]/recall` | `SquadService` (`loans: { loanedIn, loanedOut }`), `SquadOperationsService.recallLoan` | Ends active loan and restores player to parent club |
+| Competition Registration | `squad/page.tsx` (`Registration` tab) | `GET/PUT /api/careers/[saveId]/registration` | `SquadOperationsService` (`getRegistrationState`, `submitRegistration`) -> `RegistrationEngine.registerSquad` | Persists registered squad & clears stale `match_preparations` via `deleteMatchPreparations` |
+| Scouting Fog-of-War Filter/Sort | `scouting/page.tsx` | Existing scouting search API | `ScoutingService.searchPlayers` -> `FogOfWarEngine.maskPlayerProfile` | Read-only masked query using midpoints & bracketed wages when `knowledgeLevel < 100` |

@@ -1,0 +1,31 @@
+{
+  "stage": "S10",
+  "status": "COMPLETE",
+  "tag": "s10-gameplay-depth-stable",
+  "coreDbPath": "data/fbm_core.db",
+  "coreDbSha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+  "coreDbSaveCount": 219,
+  "coreDbIntegrity": "ok",
+  "builds": {
+    "engine": "PASS",
+    "db": "PASS",
+    "webTypecheck": "PASS",
+    "webProductionBuild": "PASS"
+  },
+  "tests": {
+    "engineTotal": "234/234 PASS (38.82s)",
+    "endurance": {
+      "seed1337_10seasons": "PASS (560 matches, 19.44s)",
+      "seed4242_10seasons": "PASS (560 matches, 22.95s)",
+      "seed7777_30seasons": "PASS (1680 matches, 180.14s)"
+    },
+    "s9_10_regression": "4/4 PASS (111.62s)",
+    "s10_10_releaseGate": "4/4 PASS (43.77s)"
+  },
+  "browserE2E": {
+    "desktop": "1440x900 PASS",
+    "mobile": "390x844 PASS (0 overflow)",
+    "consoleErrors": 0,
+    "failedRequests": 0
+  }
+}

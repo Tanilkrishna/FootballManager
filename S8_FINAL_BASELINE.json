@@ -1,0 +1,38 @@
+{
+  "gate": "S8.3-FINAL",
+  "status": "FROZEN_BASELINE",
+  "frozenAt": "2026-12-06T04:35:00Z",
+  "gitCommit": "7452fa580d1c3b1de57c533a214456804d47df62",
+  "gitTag": "s8-core-stable",
+  "coreDatabase": {
+    "path": "data/fbm_core.db",
+    "sha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+    "savesCount": 219,
+    "unchanged": true
+  },
+  "versions": {
+    "worldSnapshotFormatVersion": "2.0.0",
+    "clubOrgStateVersion": "1.0",
+    "archiveTables": [
+      "career_fixture_archives",
+      "career_manager_log_archives",
+      "career_transaction_archives",
+      "career_player_archives",
+      "career_financial_idempotency",
+      "save_generations"
+    ]
+  },
+  "verifiedEndurance": {
+    "seed1337_10seasons": { "seasons": 10, "completedMatches": 27320, "postponed": 0, "blocked": 0, "reportId": "diag-2026-12-05T08-18-33-604Z" },
+    "seed4242_10seasons": { "seasons": 10, "completedMatches": 27320, "postponed": 0, "blocked": 0, "reportId": "diag-2026-12-06T02-57-16-116Z" },
+    "seed7777_30seasons": { "seasons": 30, "completedMatches": 81960, "postponed": 0, "blocked": 0, "reportId": "diag-2026-12-06T04-07-25-086Z" }
+  },
+  "verifiedSuites": {
+    "engineConfigured": "199/199",
+    "engineSupplementalS8": "19/19",
+    "diagnoseCli": "28/28",
+    "webTypecheck": "PASS",
+    "webNextBuild": "PASS",
+    "webPersistenceAndE2E": "8/8"
+  }
+}

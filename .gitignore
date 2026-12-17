@@ -1,0 +1,48 @@
+node_modules/
+dist/
+build/
+.next/
+.expo/
+*.log
+.DS_Store
+
+# Data files (keep raw large files out of git)
+data/raw/
+data/cache/
+data/fbm_core_backup_*.db
+data/fbm_test*.db
+*.db-journal
+*.sqlite3-journal
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.env.local
+
+# Diagnostic CLI generated reports & logs
+tools/diagnose/.reports/
+
+# Databases & processed data (too large for GitHub)
+*.db
+*.db-shm
+*.db-wal
+data/processed/
+
+# Tests, UI snapshots, logs, and scratch artifacts
+.env.test
+apps/pipeline/tests/
+apps/web/test/
+packages/engine/test/
+tools/diagnose/test/
+docs/demo/screenshots/
+docs/reports/screenshots/
+docs/reports/s12_0_baseline/
+scratch/
+*.tsbuildinfo

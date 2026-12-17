@@ -1,0 +1,207 @@
+// Prisma Schema for Football Manager Game (Dual SQLite & PostgreSQL compatible)
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Competition {
+  id               String    @id
+  name             String
+  code             String
+  country          String
+  confederation    String    @default("UEFA")
+  tier             Int       @default(1)
+  reputation       Int       @default(50) // 1-100
+  format           String    @default("LEAGUE") // LEAGUE, KNOCKOUT, GROUP_KNOCKOUT
+  teamsCount       Int       @default(20)
+  relegationSlots  Int       @default(3)
+  promotionSlots   Int       @default(3)
+  continentalSlots Int       @default(4)
+  active           Boolean   @default(false) // Staged activation (Top 5 + UEFA initially)
+  provenanceJson   String?   // Provenance & license metadata
+
+  clubs            Club[]
+  fixtures         Fixture[]
+}
+
+model Stadium {
+  id         String   @id
+  name       String
+  capacity   Int      @default(25000)
+  city       String
+  country    String
+  latitude   Float?
+  longitude  Float?
+
+  clubs      Club[]
+}
+
+model Club {
+  id                  String       @id
+  name                String
+  shortName           String       // e.g. "ARS", "MCI"
+  competitionId       String
+  competition         Competition  @relation(fields: [competitionId], references: [id])
+  stadiumId           String?
+  stadium             Stadium?     @relation(fields: [stadiumId], references: [id])
+  
+  reputation          Int          @default(50) // 1-100
+  primaryColor        String       @default("#FFFFFF")
+  secondaryColor      String       @default("#000000")
+  balanceEur          BigInt       @default(10000000)
+  transferBudgetEur   BigInt       @default(5000000)
+  weeklyWageBudgetEur BigInt       @default(100000)
+  trainingFacilities  Int          @default(50) // 1-100
+  youthFacilities     Int          @default(50) // 1-100
+  dataQuality         Float        @default(1.0) // 0.0 - 1.0
+  provenanceJson      String?
+
+  players             Player[]
+  homeFixtures        Fixture[]    @relation("HomeClub")
+  awayFixtures        Fixture[]    @relation("AwayClub")
+}
+
+model Player {
+  id                 String             @id
+  firstName          String
+  lastName           String
+  commonName         String
+  birthDate          String
+  nationality        String             // ISO-3
+  secondNationality  String?
+  heightCm           Int                @default(180)
+  weightKg           Int                @default(75)
+  preferredFoot      String             @default("RIGHT") // LEFT, RIGHT, BOTH
+  clubId             String?
+  club               Club?              @relation(fields: [clubId], references: [id])
+  squadNumber        Int?
+  marketValueEur     BigInt             @default(0)
+  wageWeeklyEur      BigInt             @default(500)
+
+  overallRating      Int                @default(60) // 1-100 OVR
+  potentialRating    Int                @default(70) // 1-100 POT
+  dataQuality        Float              @default(1.0)
+  isSynthetic        Boolean            @default(false)
+  provenanceJson     String?
+
+  attributes         PlayerAttributes?
+  positions          PlayerPosition[]
+}
+
+model PlayerPosition {
+  id          Int      @id @default(autoincrement())
+  playerId    String
+  player      Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  position    String   // GK, CB, LB, RB, LWB, RWB, DM, CM, LM, RM, CAM, LW, RW, ST, CF
+  proficiency Int      @default(100) // 1-100 (100 = Natural, 75 = Accomplished)
+  isPrimary   Boolean  @default(false)
+}
+
+model PlayerAttributes {
+  playerId            String   @id
+  player              Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  // Technical (1-100)
+  ballControl         Int      @default(50)
+  crossing            Int      @default(50)
+  curve               Int      @default(50)
+  dribbling           Int      @default(50)
+  finishing           Int      @default(50)
+  freeKickAccuracy    Int      @default(50)
+  headingAccuracy     Int      @default(50)
+  longPassing         Int      @default(50)
+  longShots           Int      @default(50)
+  marking             Int      @default(50)
+  penalties           Int      @default(50)
+  shortPassing        Int      @default(50)
+  shotPower           Int      @default(50)
+  slidingTackle       Int      @default(50)
+  standingTackle      Int      @default(50)
+  volleys             Int      @default(50)
+
+  // Mental (1-100)
+  aggression          Int      @default(50)
+  anticipation        Int      @default(50)
+  composure           Int      @default(50)
+  concentration       Int      @default(50)
+  decisions           Int      @default(50)
+  determination       Int      @default(50)
+  flair               Int      @default(50)
+  leadership          Int      @default(50)
+  offTheBall          Int      @default(50)
+  positioning         Int      @default(50)
+  teamwork            Int      @default(50)
+  vision              Int      @default(50)
+  workRateAttacking   Int      @default(50)
+  workRateDefending   Int      @default(50)
+
+  // Physical (1-100)
+  acceleration        Int      @default(50)
+  agility             Int      @default(50)
+  balance             Int      @default(50)
+  jumpingReach        Int      @default(50)
+  naturalFitness      Int      @default(50)
+  pace                Int      @default(50)
+  stamina             Int      @default(50)
+  strength            Int      @default(50)
+
+  // Goalkeeping (1-100)
+  gkDiving            Int      @default(10)
+  gkHandling          Int      @default(10)
+  gkKicking           Int      @default(10)
+  gkPositioning       Int      @default(10)
+  gkReflexes          Int      @default(10)
+  gkOneOnOnes         Int      @default(10)
+
+  // Hidden Simulation Traits (1-100)
+  injuryProneness     Int      @default(50)
+  consistency         Int      @default(50)
+  bigMatchTemperament Int      @default(50)
+  controversy         Int      @default(20)
+  ambition            Int      @default(50)
+  loyalty             Int      @default(50)
+}
+
+model Fixture {
+  id               String       @id
+  competitionId    String
+  competition      Competition  @relation(fields: [competitionId], references: [id])
+  season           String       // e.g. "2024/2025"
+  round            Int
+  homeClubId       String
+  homeClub         Club         @relation("HomeClub", fields: [homeClubId], references: [id])
+  awayClubId       String
+  awayClub         Club         @relation("AwayClub", fields: [awayClubId], references: [id])
+  scheduledDate    String
+  status           String       @default("SCHEDULED") // SCHEDULED, PLAYING, COMPLETED, POSTPONED
+  homeScore        Int?
+  awayScore        Int?
+  isVerified       Boolean      @default(true)
+  matchEventsJson  String?
+}
+
+model PostMatchProcessing {
+  id              String    @id
+  careerId        String    @map("career_id")
+  fixtureId       String    @map("fixture_id")
+  status          String
+  lockToken       String?   @map("lock_token")
+  fencingVersion  Int       @default(1) @map("fencing_version")
+  attemptCount    Int       @default(0) @map("attempt_count")
+  startedAt       DateTime? @map("started_at")
+  leaseExpiresAt  DateTime? @map("lease_expires_at")
+  completedAt     DateTime? @map("completed_at")
+  lastError       String?   @map("last_error")
+  payloadJson     String    @default("{}") @map("payload_json")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @default(now()) @map("updated_at")
+
+  @@unique([careerId, fixtureId], name: "idx_post_match_career_fixture")
+  @@index([status, leaseExpiresAt], name: "idx_post_match_lease")
+  @@map("post_match_processing")
+}

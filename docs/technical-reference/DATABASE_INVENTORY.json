@@ -1,0 +1,1652 @@
+{
+  "database": "data/fbm_core.db",
+  "tables": [
+    {
+      "name": "Club",
+      "type": "table",
+      "rowCount": 119,
+      "ddl": "CREATE TABLE Club (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    shortName TEXT NOT NULL,\n    competitionId TEXT NOT NULL,\n    stadiumId TEXT,\n    reputation INTEGER NOT NULL DEFAULT 50,\n    primaryColor TEXT NOT NULL DEFAULT '#FFFFFF',\n    secondaryColor TEXT NOT NULL DEFAULT '#000000',\n    balanceEur INTEGER NOT NULL DEFAULT 10000000,\n    transferBudgetEur INTEGER NOT NULL DEFAULT 5000000,\n    weeklyWageBudgetEur INTEGER NOT NULL DEFAULT 100000,\n    trainingFacilities INTEGER NOT NULL DEFAULT 50,\n    youthFacilities INTEGER NOT NULL DEFAULT 50,\n    dataQuality REAL NOT NULL DEFAULT 1.0,\n    provenanceJson TEXT,\n    FOREIGN KEY (competitionId) REFERENCES Competition(id),\n    FOREIGN KEY (stadiumId) REFERENCES Stadium(id)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "shortName",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "competitionId",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "stadiumId",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "reputation",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "50",
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "primaryColor",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'#FFFFFF'",
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "secondaryColor",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'#000000'",
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "balanceEur",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "10000000",
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "transferBudgetEur",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "5000000",
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "weeklyWageBudgetEur",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "100000",
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "trainingFacilities",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "50",
+          "pk": false
+        },
+        {
+          "cid": 12,
+          "name": "youthFacilities",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "50",
+          "pk": false
+        },
+        {
+          "cid": 13,
+          "name": "dataQuality",
+          "type": "REAL",
+          "notnull": true,
+          "defaultValue": "1.0",
+          "pk": false
+        },
+        {
+          "cid": 14,
+          "name": "provenanceJson",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [
+        {
+          "id": 0,
+          "table": "Stadium",
+          "from": "stadiumId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        },
+        {
+          "id": 1,
+          "table": "Competition",
+          "from": "competitionId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_club_comp",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "competitionId"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_Club_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Competition",
+      "type": "table",
+      "rowCount": 7,
+      "ddl": "CREATE TABLE Competition (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    code TEXT NOT NULL,\n    country TEXT NOT NULL,\n    confederation TEXT NOT NULL DEFAULT 'UEFA',\n    tier INTEGER NOT NULL DEFAULT 1,\n    reputation INTEGER NOT NULL DEFAULT 50,\n    format TEXT NOT NULL DEFAULT 'LEAGUE',\n    teamsCount INTEGER NOT NULL DEFAULT 20,\n    relegationSlots INTEGER NOT NULL DEFAULT 3,\n    promotionSlots INTEGER NOT NULL DEFAULT 3,\n    continentalSlots INTEGER NOT NULL DEFAULT 4,\n    active BOOLEAN NOT NULL DEFAULT 1,\n    provenanceJson TEXT\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "code",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "country",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "confederation",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'UEFA'",
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "tier",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "1",
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "reputation",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "50",
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "format",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'LEAGUE'",
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "teamsCount",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "20",
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "relegationSlots",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "3",
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "promotionSlots",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "3",
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "continentalSlots",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "4",
+          "pk": false
+        },
+        {
+          "cid": 12,
+          "name": "active",
+          "type": "BOOLEAN",
+          "notnull": true,
+          "defaultValue": "1",
+          "pk": false
+        },
+        {
+          "cid": 13,
+          "name": "provenanceJson",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_Competition_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fixture",
+      "type": "table",
+      "rowCount": 1354,
+      "ddl": "CREATE TABLE Fixture (\n    id TEXT PRIMARY KEY,\n    competitionId TEXT NOT NULL,\n    season TEXT NOT NULL,\n    round INTEGER NOT NULL,\n    homeClubId TEXT NOT NULL,\n    awayClubId TEXT NOT NULL,\n    scheduledDate TEXT NOT NULL,\n    status TEXT NOT NULL DEFAULT 'SCHEDULED',\n    homeScore INTEGER,\n    awayScore INTEGER,\n    isVerified BOOLEAN NOT NULL DEFAULT 1,\n    matchEventsJson TEXT,\n    FOREIGN KEY (competitionId) REFERENCES Competition(id),\n    FOREIGN KEY (homeClubId) REFERENCES Club(id),\n    FOREIGN KEY (awayClubId) REFERENCES Club(id)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "competitionId",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "season",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "round",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "homeClubId",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "awayClubId",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "scheduledDate",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "status",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'SCHEDULED'",
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "homeScore",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "awayScore",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "isVerified",
+          "type": "BOOLEAN",
+          "notnull": true,
+          "defaultValue": "1",
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "matchEventsJson",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [
+        {
+          "id": 0,
+          "table": "Club",
+          "from": "awayClubId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        },
+        {
+          "id": 1,
+          "table": "Club",
+          "from": "homeClubId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        },
+        {
+          "id": 2,
+          "table": "Competition",
+          "from": "competitionId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_fixture_date",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "scheduledDate"
+          ]
+        },
+        {
+          "name": "idx_fixture_comp",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "competitionId",
+            "round"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_Fixture_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Player",
+      "type": "table",
+      "rowCount": 5067,
+      "ddl": "CREATE TABLE Player (\n    id TEXT PRIMARY KEY,\n    firstName TEXT NOT NULL,\n    lastName TEXT NOT NULL,\n    commonName TEXT NOT NULL,\n    birthDate TEXT NOT NULL,\n    nationality TEXT NOT NULL,\n    secondNationality TEXT,\n    heightCm INTEGER NOT NULL DEFAULT 180,\n    weightKg INTEGER NOT NULL DEFAULT 75,\n    preferredFoot TEXT NOT NULL DEFAULT 'RIGHT',\n    clubId TEXT,\n    squadNumber INTEGER,\n    marketValueEur INTEGER NOT NULL DEFAULT 0,\n    wageWeeklyEur INTEGER NOT NULL DEFAULT 500,\n    overallRating INTEGER NOT NULL DEFAULT 60,\n    potentialRating INTEGER NOT NULL DEFAULT 70,\n    dataQuality REAL NOT NULL DEFAULT 1.0,\n    isSynthetic BOOLEAN NOT NULL DEFAULT 0,\n    provenanceJson TEXT,\n    FOREIGN KEY (clubId) REFERENCES Club(id)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "firstName",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "lastName",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "commonName",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "birthDate",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "nationality",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "secondNationality",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "heightCm",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "180",
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "weightKg",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "75",
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "preferredFoot",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": "'RIGHT'",
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "clubId",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "squadNumber",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 12,
+          "name": "marketValueEur",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "0",
+          "pk": false
+        },
+        {
+          "cid": 13,
+          "name": "wageWeeklyEur",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "500",
+          "pk": false
+        },
+        {
+          "cid": 14,
+          "name": "overallRating",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "60",
+          "pk": false
+        },
+        {
+          "cid": 15,
+          "name": "potentialRating",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "70",
+          "pk": false
+        },
+        {
+          "cid": 16,
+          "name": "dataQuality",
+          "type": "REAL",
+          "notnull": true,
+          "defaultValue": "1.0",
+          "pk": false
+        },
+        {
+          "cid": 17,
+          "name": "isSynthetic",
+          "type": "BOOLEAN",
+          "notnull": true,
+          "defaultValue": "0",
+          "pk": false
+        },
+        {
+          "cid": 18,
+          "name": "provenanceJson",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [
+        {
+          "id": 0,
+          "table": "Club",
+          "from": "clubId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "NO ACTION"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_player_pot",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "potentialRating"
+          ]
+        },
+        {
+          "name": "idx_player_ovr",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "overallRating"
+          ]
+        },
+        {
+          "name": "idx_player_club",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "clubId"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_Player_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PlayerAttributes",
+      "type": "table",
+      "rowCount": 5067,
+      "ddl": "CREATE TABLE PlayerAttributes (\n    playerId TEXT PRIMARY KEY,\n    ballControl INTEGER NOT NULL,\n    crossing INTEGER NOT NULL,\n    curve INTEGER NOT NULL,\n    dribbling INTEGER NOT NULL,\n    finishing INTEGER NOT NULL,\n    freeKickAccuracy INTEGER NOT NULL,\n    headingAccuracy INTEGER NOT NULL,\n    longPassing INTEGER NOT NULL,\n    longShots INTEGER NOT NULL,\n    marking INTEGER NOT NULL,\n    penalties INTEGER NOT NULL,\n    shortPassing INTEGER NOT NULL,\n    shotPower INTEGER NOT NULL,\n    slidingTackle INTEGER NOT NULL,\n    standingTackle INTEGER NOT NULL,\n    volleys INTEGER NOT NULL,\n    aggression INTEGER NOT NULL,\n    anticipation INTEGER NOT NULL,\n    composure INTEGER NOT NULL,\n    concentration INTEGER NOT NULL,\n    decisions INTEGER NOT NULL,\n    determination INTEGER NOT NULL,\n    flair INTEGER NOT NULL,\n    leadership INTEGER NOT NULL,\n    offTheBall INTEGER NOT NULL,\n    positioning INTEGER NOT NULL,\n    teamwork INTEGER NOT NULL,\n    vision INTEGER NOT NULL,\n    workRateAttacking INTEGER NOT NULL,\n    workRateDefending INTEGER NOT NULL,\n    acceleration INTEGER NOT NULL,\n    agility INTEGER NOT NULL,\n    balance INTEGER NOT NULL,\n    jumpingReach INTEGER NOT NULL,\n    naturalFitness INTEGER NOT NULL,\n    pace INTEGER NOT NULL,\n    stamina INTEGER NOT NULL,\n    strength INTEGER NOT NULL,\n    gkDiving INTEGER NOT NULL,\n    gkHandling INTEGER NOT NULL,\n    gkKicking INTEGER NOT NULL,\n    gkPositioning INTEGER NOT NULL,\n    gkReflexes INTEGER NOT NULL,\n    gkOneOnOnes INTEGER NOT NULL,\n    injuryProneness INTEGER NOT NULL,\n    consistency INTEGER NOT NULL,\n    bigMatchTemperament INTEGER NOT NULL,\n    controversy INTEGER NOT NULL,\n    ambition INTEGER NOT NULL,\n    loyalty INTEGER NOT NULL,\n    FOREIGN KEY (playerId) REFERENCES Player(id) ON DELETE CASCADE\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "playerId",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "ballControl",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "crossing",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "curve",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "dribbling",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "finishing",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "freeKickAccuracy",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "headingAccuracy",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "longPassing",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "longShots",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "marking",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "penalties",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 12,
+          "name": "shortPassing",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 13,
+          "name": "shotPower",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 14,
+          "name": "slidingTackle",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 15,
+          "name": "standingTackle",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 16,
+          "name": "volleys",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 17,
+          "name": "aggression",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 18,
+          "name": "anticipation",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 19,
+          "name": "composure",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 20,
+          "name": "concentration",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 21,
+          "name": "decisions",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 22,
+          "name": "determination",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 23,
+          "name": "flair",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 24,
+          "name": "leadership",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 25,
+          "name": "offTheBall",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 26,
+          "name": "positioning",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 27,
+          "name": "teamwork",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 28,
+          "name": "vision",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 29,
+          "name": "workRateAttacking",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 30,
+          "name": "workRateDefending",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 31,
+          "name": "acceleration",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 32,
+          "name": "agility",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 33,
+          "name": "balance",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 34,
+          "name": "jumpingReach",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 35,
+          "name": "naturalFitness",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 36,
+          "name": "pace",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 37,
+          "name": "stamina",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 38,
+          "name": "strength",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 39,
+          "name": "gkDiving",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 40,
+          "name": "gkHandling",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 41,
+          "name": "gkKicking",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 42,
+          "name": "gkPositioning",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 43,
+          "name": "gkReflexes",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 44,
+          "name": "gkOneOnOnes",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 45,
+          "name": "injuryProneness",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 46,
+          "name": "consistency",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 47,
+          "name": "bigMatchTemperament",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 48,
+          "name": "controversy",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 49,
+          "name": "ambition",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 50,
+          "name": "loyalty",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [
+        {
+          "id": 0,
+          "table": "Player",
+          "from": "playerId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "CASCADE"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_PlayerAttributes_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "playerId"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PlayerPosition",
+      "type": "table",
+      "rowCount": 5067,
+      "ddl": "CREATE TABLE PlayerPosition (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    playerId TEXT NOT NULL,\n    position TEXT NOT NULL,\n    proficiency INTEGER NOT NULL DEFAULT 100,\n    isPrimary BOOLEAN NOT NULL DEFAULT 0,\n    FOREIGN KEY (playerId) REFERENCES Player(id) ON DELETE CASCADE\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "playerId",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "position",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "proficiency",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "100",
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "isPrimary",
+          "type": "BOOLEAN",
+          "notnull": true,
+          "defaultValue": "0",
+          "pk": false
+        }
+      ],
+      "foreignKeys": [
+        {
+          "id": 0,
+          "table": "Player",
+          "from": "playerId",
+          "to": "id",
+          "onUpdate": "NO ACTION",
+          "onDelete": "CASCADE"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_pos_player",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "playerId"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stadium",
+      "type": "table",
+      "rowCount": 119,
+      "ddl": "CREATE TABLE Stadium (\n    id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    capacity INTEGER NOT NULL DEFAULT 25000,\n    city TEXT NOT NULL,\n    country TEXT NOT NULL,\n    latitude REAL,\n    longitude REAL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "capacity",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "25000",
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "city",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "country",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "latitude",
+          "type": "REAL",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "longitude",
+          "type": "REAL",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_Stadium_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "match_preparations",
+      "type": "table",
+      "rowCount": 0,
+      "ddl": "CREATE TABLE match_preparations (\n        id TEXT PRIMARY KEY,\n        career_id TEXT NOT NULL,\n        fixture_id TEXT NOT NULL,\n        club_id TEXT NOT NULL,\n        opponent_club_id TEXT NOT NULL,\n        formation_id TEXT NOT NULL,\n        status TEXT NOT NULL,\n        payload_json TEXT NOT NULL,\n        version INTEGER DEFAULT 1,\n        created_at DATETIME DEFAULT CURRENT_TIMESTAMP,\n        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP\n      )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "career_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "fixture_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "club_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "opponent_club_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "formation_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "status",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "payload_json",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "version",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": "1",
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "created_at",
+          "type": "DATETIME",
+          "notnull": false,
+          "defaultValue": "CURRENT_TIMESTAMP",
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "updated_at",
+          "type": "DATETIME",
+          "notnull": false,
+          "defaultValue": "CURRENT_TIMESTAMP",
+          "pk": false
+        }
+      ],
+      "foreignKeys": [],
+      "indexes": [
+        {
+          "name": "idx_match_prep_career_fixture",
+          "unique": false,
+          "origin": "c",
+          "columns": [
+            "career_id",
+            "fixture_id"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_match_preparations_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "match_simulations",
+      "type": "table",
+      "rowCount": 0,
+      "ddl": "CREATE TABLE match_simulations (\n        id TEXT NOT NULL,\n        career_id TEXT NOT NULL,\n        fixture_id TEXT NOT NULL,\n        home_club_id TEXT NOT NULL,\n        away_club_id TEXT NOT NULL,\n        seed INTEGER NOT NULL,\n        engine_version TEXT NOT NULL,\n        input_fingerprint TEXT NOT NULL,\n        status TEXT NOT NULL,\n        home_score INTEGER NOT NULL,\n        away_score INTEGER NOT NULL,\n        regular_time_home_score INTEGER NOT NULL,\n        regular_time_away_score INTEGER NOT NULL,\n        extra_time_played INTEGER NOT NULL DEFAULT 0,\n        extra_time_home_score INTEGER,\n        extra_time_away_score INTEGER,\n        penalty_shootout_played INTEGER NOT NULL DEFAULT 0,\n        penalty_home_score INTEGER,\n        penalty_away_score INTEGER,\n        winner_club_id TEXT,\n        payload_json TEXT NOT NULL,\n        created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,\n        completed_at DATETIME,\n        PRIMARY KEY (career_id, fixture_id)\n      )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 1,
+          "name": "career_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 2,
+          "name": "fixture_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 3,
+          "name": "home_club_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "away_club_id",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "seed",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "engine_version",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "input_fingerprint",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 8,
+          "name": "status",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 9,
+          "name": "home_score",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 10,
+          "name": "away_score",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 11,
+          "name": "regular_time_home_score",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 12,
+          "name": "regular_time_away_score",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 13,
+          "name": "extra_time_played",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "0",
+          "pk": false
+        },
+        {
+          "cid": 14,
+          "name": "extra_time_home_score",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 15,
+          "name": "extra_time_away_score",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 16,
+          "name": "penalty_shootout_played",
+          "type": "INTEGER",
+          "notnull": true,
+          "defaultValue": "0",
+          "pk": false
+        },
+        {
+          "cid": 17,
+          "name": "penalty_home_score",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 18,
+          "name": "penalty_away_score",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 19,
+          "name": "winner_club_id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 20,
+          "name": "payload_json",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 21,
+          "name": "created_at",
+          "type": "DATETIME",
+          "notnull": true,
+          "defaultValue": "CURRENT_TIMESTAMP",
+          "pk": false
+        },
+        {
+          "cid": 22,
+          "name": "completed_at",
+          "type": "DATETIME",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": false
+        }
+      ],
+      "foreignKeys": [],
+      "indexes": [
+        {
+          "name": "idx_match_sim_career_fixture",
+          "unique": true,
+          "origin": "c",
+          "columns": [
+            "career_id",
+            "fixture_id"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_match_simulations_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "career_id",
+            "fixture_id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "save_games",
+      "type": "table",
+      "rowCount": 219,
+      "ddl": "CREATE TABLE save_games (\n        id TEXT PRIMARY KEY,\n        name TEXT NOT NULL,\n        season TEXT NOT NULL,\n        current_date TEXT NOT NULL,\n        payload_json TEXT NOT NULL,\n        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,\n        created_at DATETIME DEFAULT CURRENT_TIMESTAMP\n      , version INTEGER DEFAULT 1)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": false,
+          "defaultValue": null,
+          "pk": true
+        },
+        {
+          "cid": 1,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 2,
+          "name": "season",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 3,
+          "name": "current_date",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 4,
+          "name": "payload_json",
+          "type": "TEXT",
+          "notnull": true,
+          "defaultValue": null,
+          "pk": false
+        },
+        {
+          "cid": 5,
+          "name": "updated_at",
+          "type": "DATETIME",
+          "notnull": false,
+          "defaultValue": "CURRENT_TIMESTAMP",
+          "pk": false
+        },
+        {
+          "cid": 6,
+          "name": "created_at",
+          "type": "DATETIME",
+          "notnull": false,
+          "defaultValue": "CURRENT_TIMESTAMP",
+          "pk": false
+        },
+        {
+          "cid": 7,
+          "name": "version",
+          "type": "INTEGER",
+          "notnull": false,
+          "defaultValue": "1",
+          "pk": false
+        }
+      ],
+      "foreignKeys": [],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_save_games_1",
+          "unique": true,
+          "origin": "pk",
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    }
+  ]
+}

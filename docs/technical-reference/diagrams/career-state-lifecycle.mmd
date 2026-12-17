@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> EMPLOYED
+    EMPLOYED --> UNEMPLOYED: Resign / Dismissed / Expired
+    UNEMPLOYED --> EMPLOYED: Accept Job Offer
+    EMPLOYED --> RETIRED: Retire
+    UNEMPLOYED --> RETIRED: Retire

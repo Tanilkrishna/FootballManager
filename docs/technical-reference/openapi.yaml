@@ -1,0 +1,2221 @@
+openapi: 3.0.3
+info:
+  title: FBM_GAME Local Simulation API
+  version: 1.0.0
+  description: Source-verified OpenAPI 3.0.3 specification derived from all 72 Next.js App Router handlers in apps/web/src/app/api/.
+servers:
+  - url: http://127.0.0.1:3000
+    description: Local Next.js server
+paths:
+  /api/careers:
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers"
+      description: "Handler: apps/web/src/app/api/careers/route.ts (L7-L17)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers"
+      description: "Handler: apps/web/src/app/api/careers/route.ts (L19-L39)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '201':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/route.ts (L6-L27)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/academy:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/academy"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/academy/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/academy/promote:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/academy/promote"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/academy/promote/route.ts (L5-L21)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/academy/release:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/academy/release"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/academy/release/route.ts (L5-L20)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/advance-day:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/advance-day"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/advance-day/route.ts (L6-L45)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/board:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/board"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/board/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/board/contract/respond:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/board/contract/respond"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/board/contract/respond/route.ts (L5-L25)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/dashboard:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/dashboard"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/dashboard/route.ts (L6-L22)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/finances:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/finances"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/finances/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/finances"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/finances/route.ts (L18-L33)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/inbox:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/inbox"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/inbox/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/inbox/{messageId}/read:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: messageId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/inbox/{messageId}/read"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/inbox/[messageId]/read/route.ts (L5-L17)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/infrastructure:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/infrastructure"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/infrastructure/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/infrastructure/request:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/infrastructure/request"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/infrastructure/request/route.ts (L5-L24)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/jobs:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/jobs"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/jobs/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/jobs/offers/{offerId}/respond:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: offerId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/jobs/offers/{offerId}/respond"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/jobs/offers/[offerId]/respond/route.ts (L5-L26)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/jobs/{vacancyId}/apply:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: vacancyId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/jobs/{vacancyId}/apply"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/jobs/[vacancyId]/apply/route.ts (L5-L17)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/lineup:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    put:
+      tags:
+        - Careers & Club Operations
+      summary: "PUT /api/careers/{saveId}/lineup"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/lineup/route.ts (L5-L40)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/manager:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/manager"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/manager/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/manager/resign:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/manager/resign"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/manager/resign/route.ts (L5-L17)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/manager/retire:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/manager/retire"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/manager/retire/route.ts (L5-L17)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/next:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matchday Preparation
+      summary: "GET /api/careers/{saveId}/matchday/next"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/next/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/{fixtureId}/availability:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matchday Preparation
+      summary: "GET /api/careers/{saveId}/matchday/{fixtureId}/availability"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/availability/route.ts (L4-L21)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/{fixtureId}/opponent-report:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matchday Preparation
+      summary: "GET /api/careers/{saveId}/matchday/{fixtureId}/opponent-report"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/opponent-report/route.ts (L4-L21)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/{fixtureId}/preparation:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matchday Preparation
+      summary: "GET /api/careers/{saveId}/matchday/{fixtureId}/preparation"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/preparation/route.ts (L4-L21)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    put:
+      tags:
+        - Matchday Preparation
+      summary: "PUT /api/careers/{saveId}/matchday/{fixtureId}/preparation"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/preparation/route.ts (L23-L51)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/{fixtureId}/ready:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matchday Preparation
+      summary: "POST /api/careers/{saveId}/matchday/{fixtureId}/ready"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/ready/route.ts (L4-L30)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matchday/{fixtureId}/validate:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matchday Preparation
+      summary: "POST /api/careers/{saveId}/matchday/{fixtureId}/validate"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matchday/[fixtureId]/validate/route.ts (L4-L21)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/route.ts (L4-L23)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/events:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/events"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/events/route.ts (L4-L22)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/post-match:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/post-match"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts (L101-L122)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    patch:
+      tags:
+        - Matches & Sessions
+      summary: "PATCH /api/careers/{saveId}/matches/{fixtureId}/post-match"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts (L66-L99)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/post-match"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/post-match/route.ts (L4-L64)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/report:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/report"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/report/route.ts (L4-L22)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/session"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/route.ts (L7-L17)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/route.ts (L19-L29)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/advance:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session/advance"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/advance/route.ts (L12-L37)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/complete:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session/complete"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/complete/route.ts (L11-L35)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/continue:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session/continue"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/continue/route.ts (L11-L35)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/skip-halftime:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session/skip-halftime"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/skip-halftime/route.ts (L11-L35)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/substitute:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/session/substitute"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/substitute/route.ts (L20-L45)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/session/tactics:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    patch:
+      tags:
+        - Matches & Sessions
+      summary: "PATCH /api/careers/{saveId}/matches/{fixtureId}/session/tactics"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/session/tactics/route.ts (L23-L48)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/simulate:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Matches & Sessions
+      summary: "POST /api/careers/{saveId}/matches/{fixtureId}/simulate"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/simulate/route.ts (L4-L38)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/simulation-status:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/simulation-status"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/simulation-status/route.ts (L4-L31)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/matches/{fixtureId}/statistics:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: fixtureId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Matches & Sessions
+      summary: "GET /api/careers/{saveId}/matches/{fixtureId}/statistics"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/matches/[fixtureId]/statistics/route.ts (L4-L22)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/players/{playerId}:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: playerId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/players/{playerId}"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/players/[playerId]/route.ts (L6-L33)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/scouting:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Scouting
+      summary: "GET /api/careers/{saveId}/scouting"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/route.ts (L4-L49)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/scouting/assign:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    delete:
+      tags:
+        - Scouting
+      summary: "DELETE /api/careers/{saveId}/scouting/assign"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/assign/route.ts (L36-L60)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Scouting
+      summary: "POST /api/careers/{saveId}/scouting/assign"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/assign/route.ts (L4-L34)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/scouting/network:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Scouting
+      summary: "GET /api/careers/{saveId}/scouting/network"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/network/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/scouting/players/{playerId}:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: playerId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Scouting
+      summary: "GET /api/careers/{saveId}/scouting/players/{playerId}"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/players/[playerId]/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/scouting/shortlist:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    delete:
+      tags:
+        - Scouting
+      summary: "DELETE /api/careers/{saveId}/scouting/shortlist"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts (L43-L64)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    get:
+      tags:
+        - Scouting
+      summary: "GET /api/careers/{saveId}/scouting/shortlist"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Scouting
+      summary: "POST /api/careers/{saveId}/scouting/shortlist"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/scouting/shortlist/route.ts (L20-L41)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/squad:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/squad"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/squad/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/staff:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/staff"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/staff/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/staff/hire:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/staff/hire"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/staff/hire/route.ts (L5-L22)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/staff/{staffId}/release:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: staffId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/staff/{staffId}/release"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/staff/[staffId]/release/route.ts (L5-L19)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/staff/{staffId}/renew:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: staffId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/staff/{staffId}/renew"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/staff/[staffId]/renew/route.ts (L5-L21)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/tactics:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/tactics"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/tactics/route.ts (L5-L19)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    put:
+      tags:
+        - Careers & Club Operations
+      summary: "PUT /api/careers/{saveId}/tactics"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/tactics/route.ts (L21-L49)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/training:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Careers & Club Operations
+      summary: "GET /api/careers/{saveId}/training"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/training/route.ts (L5-L16)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+    post:
+      tags:
+        - Careers & Club Operations
+      summary: "POST /api/careers/{saveId}/training"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/training/route.ts (L18-L34)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/transfers:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Transfers
+      summary: "GET /api/careers/{saveId}/transfers"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/transfers/route.ts (L4-L18)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/transfers/contracts:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Transfers
+      summary: "POST /api/careers/{saveId}/transfers/contracts"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/transfers/contracts/route.ts (L4-L43)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/transfers/finalize:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Transfers
+      summary: "POST /api/careers/{saveId}/transfers/finalize"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/transfers/finalize/route.ts (L4-L25)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/transfers/offers:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Transfers
+      summary: "POST /api/careers/{saveId}/transfers/offers"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/transfers/offers/route.ts (L4-L49)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/careers/{saveId}/transfers/offers/{offerId}/respond:
+    parameters:
+      - name: saveId
+        in: path
+        required: true
+        schema:
+          type: string
+      - name: offerId
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags:
+        - Transfers
+      summary: "POST /api/careers/{saveId}/transfers/offers/{offerId}/respond"
+      description: "Handler: apps/web/src/app/api/careers/[saveId]/transfers/offers/[offerId]/respond/route.ts (L4-L44)"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/clubs:
+    get:
+      tags:
+        - Clubs
+      summary: "GET /api/clubs"
+      description: "Handler: apps/web/src/app/api/clubs/route.ts (L7-L36)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error
+  /api/clubs/{clubId}:
+    parameters:
+      - name: clubId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      tags:
+        - Clubs
+      summary: "GET /api/clubs/{clubId}"
+      description: "Handler: apps/web/src/app/api/clubs/[clubId]/route.ts (L6-L31)"
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+        '400':
+          description: Validation or domain error
+        '404':
+          description: Resource not found
+        '409':
+          description: Optimistic concurrency or lock conflict
+        '500':
+          description: Internal server error

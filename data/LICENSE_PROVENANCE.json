@@ -1,0 +1,98 @@
+{
+  "title": "Football Manager Simulation - Data Provenance & License Manifest",
+  "assessment_status": "DATA PROVENANCE REVIEW COMPLETE — DECLARED OPEN LICENSES VERIFIED — THIRD-PARTY RIGHTS QUALIFICATIONS DOCUMENTED.",
+  "release_scope": "Local single-player personal gameplay only. Public or commercial distribution is not authorized without independent legal and rights clearance.",
+  "unofficial_disclaimer": "FBM_GAME is an independent, unofficial simulation not affiliated with or endorsed by football clubs, leagues, governing bodies, Transfermarkt, or commercial football management game publishers.",
+  "generated_at": "2026-11-30T05:46:00+00:00",
+  "sources": {
+    "transfermarkt-datasets": {
+      "source_name": "transfermarkt-datasets",
+      "repository_url": "https://github.com/dcaribou/transfermarkt-datasets",
+      "author": "David Caribou (dcaribou)",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "snapshot_cutoff_date": "2026-07-06",
+      "observation_date": "2026-11-30",
+      "upstream_rights_qualification": "transfermarkt-datasets is community-maintained from upstream Transfermarkt data. Its CC0 1.0 declaration does not independently guarantee clearance of every underlying third-party copyright, trademark, database right, or personality right.",
+      "trademark_notice": "CC0 1.0 covers factual data and statistics. It does NOT convey trademark rights for club badges, official logos, or registered commercial brand names. Visual club crests and official emblems must remain segregated and are NOT bundled.",
+      "expected_tables": [
+        "competitions",
+        "clubs",
+        "players",
+        "appearances",
+        "transfers",
+        "player_valuations"
+      ]
+    },
+    "openfootball": {
+      "source_name": "openfootball",
+      "repository_url": "https://github.com/openfootball/football.json",
+      "author": "Gerald Bauer & openfootball contributors",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dataset_version": "2024/2025",
+      "observation_date": "2026-11-13",
+      "trademark_notice": "Public domain match fixtures, results, and tournament schedules."
+    },
+    "wikidata": {
+      "source_name": "wikidata",
+      "repository_url": "https://www.wikidata.org",
+      "license_documentation_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "author": "Wikimedia Foundation & Wikidata contributors",
+      "license": "CC0 1.0 Universal (Public Domain for structured data)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "observation_date": "2026-11-30",
+      "local_cache_file": "data/raw/wikidata_stadiums_cache.json",
+      "trademark_notice": "Geographic coordinates, stadium cities/municipalities, and verified player birthdates."
+    }
+  },
+  "data_categories": {
+    "source_verified_factual": "Player identities, nationalities, verified birthdates, club/competition identities, stadium names/capacities, Wikidata-verified cities/coordinates, and historical openfootball fixtures.",
+    "independently_calculated": "Player attributes, overallRating, potentialRating (RatingSynthesizer), wage formula, and 849 missing-source market value estimates in data/fbm_enriched_v1.db (PlayerValuationEngine).",
+    "simulation_initialized": "Club balances, transfer/wage budgets, training/youth facility ratings, reputation, and ticket baselines.",
+    "simulation_generated": "Future procedural schedules (PROCEDURALLY_GENERATED_SCHEDULE), generated staff, youth academy intakes (isSynthetic=true), and in-game transactions.",
+    "unknown_or_unavailable": "Unverified birthdates (e.g. 849390 Max Wendt = UNKNOWN), unresolved stadium coordinates (NULL), and default weightKg (75)."
+  },
+  "community_pack_policy": "Community data packs must preserve original source provenance and licensing qualifications; optional community packs remain subject to applicable third-party rights.",
+  "ingested_tables": {
+    "Competition": {
+      "source": "transfermarkt-datasets",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "repository": "https://github.com/dcaribou/transfermarkt-datasets",
+      "author": "David Caribou (dcaribou)",
+      "file_name": "competitions.csv",
+      "sha256_checksum": "fadaf2992e01f8450d8d419006b0f533bbd6742163f4a0c5ee6a157fae7b791e",
+      "records_count": 7,
+      "data_quality_score": 1.0,
+      "verified_at": "2026-11-13T18:38:29.160303+00:00",
+      "trademark_disclaimer": "CC0 1.0 covers factual data and statistics. It does NOT convey trademark rights for club badges, official logos, or registered commercial brand names."
+    },
+    "Club": {
+      "source": "transfermarkt-datasets",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "repository": "https://github.com/dcaribou/transfermarkt-datasets",
+      "author": "David Caribou (dcaribou)",
+      "file_name": "clubs.csv",
+      "sha256_checksum": "26dc6113d8206246145add2c7a318a657b3995fccdb0c9004d65ca6ae5e5968b",
+      "records_count": 119,
+      "data_quality_score": 0.98,
+      "verified_at": "2026-11-13T18:38:29.267281+00:00",
+      "trademark_disclaimer": "CC0 1.0 covers factual data and statistics. It does NOT convey trademark rights for club badges, official logos, or registered commercial brand names."
+    },
+    "Player": {
+      "source": "transfermarkt-datasets",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "repository": "https://github.com/dcaribou/transfermarkt-datasets",
+      "author": "David Caribou (dcaribou)",
+      "file_name": "players.csv",
+      "sha256_checksum": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66",
+      "records_count": 5067,
+      "data_quality_score": 0.99,
+      "verified_at": "2026-11-13T18:38:46.646619+00:00",
+      "trademark_disclaimer": "CC0 1.0 covers factual data and statistics. It does NOT convey trademark rights for club badges, official logos, or registered commercial brand names."
+    }
+  }
+}

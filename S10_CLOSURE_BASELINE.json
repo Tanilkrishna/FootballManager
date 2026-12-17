@@ -1,0 +1,39 @@
+{
+  "stage": "stage-10-closure",
+  "branch": "stage-10",
+  "protectedTags": {
+    "s9": "s9-gameplay-stable",
+    "s9Commit": "7c979bcc6c6bc31d0013e3886a0b66f90ba1b7f7",
+    "s10Initial": "s10-gameplay-depth-stable",
+    "s10InitialCommit": "bb2aeef"
+  },
+  "coreDb": {
+    "path": "data/fbm_core.db",
+    "sha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+    "integrity": "ok",
+    "fkViolations": 0,
+    "saveGamesCount": 219
+  },
+  "regression": {
+    "engineConfigured": { "passed": 234, "failed": 0 },
+    "engineHumanCareer": { "passed": 1, "failed": 0 },
+    "enginePerfCompare": { "passed": 1, "failed": 0 },
+    "webReleaseGates": { "passed": 10, "failed": 0 },
+    "webBrowser23": { "passed": 1, "failed": 0, "consoleErrors": 0, "failedRequests": 0, "mobileOverflows": 0 },
+    "pythonPipelineSafe": { "passed": 4, "deselected": 1, "failed": 0 }
+  },
+  "enduranceFullWorld": {
+    "clubsTotal": 119,
+    "seed1337": { "seasons": 10, "days": 3971, "matches": 30047, "blockedFixtures": 9, "hardViolations": 0 },
+    "seed4242": { "seasons": 10, "days": 3606, "matches": 27320, "blockedFixtures": 0, "hardViolations": 0 },
+    "seed7777": { "seasons": 30, "days": 10911, "matches": 81960, "blockedFixtures": 0, "hardViolations": 0 },
+    "totalSeasons": 50,
+    "totalMatches": 139327
+  },
+  "performanceComparison": {
+    "workload": "20 clubs, 500 players, 380 matches, seed 1337",
+    "stage9": { "daily30Ms": 1606.36, "seasonRolloverMs": 6495.1, "serializeMs": 80.92, "loadMs": 160.83, "saveSizeKb": 6929.9, "heapMb": 65.8 },
+    "stage10": { "daily30Ms": 1626.2, "seasonRolloverMs": 9451.31, "serializeMs": 361.26, "loadMs": 392.33, "saveSizeKb": 8443.6, "heapMb": 63.0 }
+  },
+  "verdict": "STAGE 10 FULLY CLOSED — ALL MANDATORY RELEASE GATES PASSED"
+}

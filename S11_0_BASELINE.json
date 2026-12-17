@@ -1,0 +1,42 @@
+{
+  "stage": "S11.0",
+  "status": "BASELINE_PROTECTED",
+  "baseBranch": "stage-10",
+  "baseTag": "s10-final-closure-stable",
+  "baseCommit": "7aae3ffdb98366a0008931ca492d840bf85a7682",
+  "implementationBranch": "stage-11",
+  "protectedDbPath": "data/fbm_core.db",
+  "protectedDbSha256": "23117384FD8F688D12A3E5B4EC25CDF7C9F7E2144DF30AA6E4AB6BDEDCBEE73B",
+  "protectedDbSaveCount": 219,
+  "protectedDbIntegrity": "ok",
+  "protectedDbForeignKeyViolations": 0,
+  "s10BenchmarkBaseline": {
+    "workload": "createBenchmarkWorld(1337) — 20 clubs, 500 players, 380 matches",
+    "daily30Ms": 1626.20,
+    "seasonRolloverMs": 9451.31,
+    "serializeMs": 361.26,
+    "loadMs": 392.33,
+    "saveSizeKb": 8443.6,
+    "heapMb": 63.0
+  },
+  "s10FullWorldSeason30Baseline": {
+    "workload": "119 clubs, Seed 7777, Season 30 (2053/2054)",
+    "activeSnapshotBytes": 155371215,
+    "logicalArchiveBytes": 1219717304,
+    "saveMs": 9956,
+    "loadMs": 16866,
+    "rssMb": 978.91,
+    "heapUsedMb": 997.98
+  },
+  "s11Targets": {
+    "seasonRolloverMs": 6500,
+    "serializeMs": 150,
+    "loadMs": 200,
+    "season30SaveMs": 5000,
+    "season30LoadMs": 8000,
+    "season30ActiveSnapshotBytes": 26214400,
+    "season30EncodedArchiveBytes": 262144000,
+    "archiveTxTimeoutMs": 30000,
+    "preventableAiEligibilityFailures": 0
+  }
+}

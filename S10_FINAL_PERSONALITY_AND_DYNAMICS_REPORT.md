@@ -1,0 +1,5 @@
+# S10 — Final Personality and Dynamics Report
+
+- **Personality System (`PersonalityEngine`)**: Initializes 12 bounded simulation attributes (1–100) deterministically from `(seed, player.id)` anchored to existing football traits (`determination`, `leadership`, `teamwork`, `consistency`, `bigMatchTemperament`, `ambition`, `loyalty`, `controversy`).
+- **Fog of War**: `FogOfWarEngine.maskPlayerProfile` and `SquadService.getPlayerProfile` expose only `VisiblePersonalitySummary` (qualitative classification, leadership trait, professional attitude, known/unknown counts, behavioral tendencies, and manager observations). Raw numerical personality attributes are never leaked to API responses or frontend state.
+- **Dressing-Room Dynamics (`DynamicsEngine`)**: Tracks 6 hierarchy tiers (`TEAM_LEADER` through `NEW_ARRIVAL`), sparse group-based social groups (O(N log N)), `atmosphere`, `cohesion`, `managerialSupport`, `leadershipStability`, and deduplicated events (`LEADER_SOLD`, `NEW_SIGNING`, `ACADEMY_PROMOTED`, `PROMISE_BROKEN`, etc.).

@@ -1,0 +1,15 @@
+{
+  "name": "@fbm/engine",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test --experimental-strip-types test/simulation.test.ts test/calendar.test.ts test/competition.test.ts test/competition-foundation.test.ts test/competition-lifecycle-edge-cases.test.ts test/benchmark.test.ts test/database-integration.test.ts test/manager.test.ts test/manager-hardening.test.ts test/transfer.test.ts test/transfer-validation.test.ts test/age-integrity.test.ts test/scouting.test.ts test/match-simulation.test.ts test/player-progression.test.ts test/condition-recovery-fatigue.test.ts test/injury-lifecycle.test.ts test/disciplinary-engine.test.ts test/season-lifecycle-s1.test.ts test/squad-sustainability-s2.test.ts test/world-initialization-s3.test.ts test/player-lifecycle-s4.test.ts test/financial-ecosystem-s5.test.ts test/financial-balancing-s5b.test.ts test/matchday-eligibility-s6.test.ts test/persistence-optimization-s7.test.ts test/s10-1-personality.test.ts test/s10-2-dynamics.test.ts test/s10-3-morale.test.ts test/s10-4-promises.test.ts test/s10-5-relationships.test.ts test/s10-6-manager-career.test.ts test/s10-7-board-supporters.test.ts test/s10-8-difficulty-ai.test.ts test/s10-9-career-legacy.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
