@@ -34,6 +34,7 @@ tools/diagnose/.reports/
 *.db-shm
 *.db-wal
 data/processed/
+data/*.zip
 
 # UI snapshots, logs, and scratch artifacts
 .env.test
